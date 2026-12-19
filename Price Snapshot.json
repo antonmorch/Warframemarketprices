@@ -1,29 +1,29 @@
 {
- "time": "2026-12-18 21:37 UTC",
+ "time": "2026-12-19 03:26 UTC",
  "rows": [
   {
    "set": "Acceltra Prime Set",
    "slug": "acceltra_prime_set",
    "category": "weapon",
-   "set_price_ingame": 44,
-   "set_price_online": 44,
-   "parts_sum_ingame": 43,
-   "parts_sum_online": 39,
+   "set_price_ingame": 43,
+   "set_price_online": 43,
+   "parts_sum_ingame": 42,
+   "parts_sum_online": 42,
    "missing_parts": 0,
    "difference_ingame": -1,
-   "difference_online": -5,
+   "difference_online": -1,
    "pct_ingame": -2.3,
-   "pct_online": -11.4,
+   "pct_online": -2.3,
    "parts": [
     {
      "slug": "acceltra_prime_barrel",
      "ingame": 14,
-     "online": 10
+     "online": 14
     },
     {
      "slug": "acceltra_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "acceltra_prime_receiver",
@@ -32,8 +32,8 @@
     },
     {
      "slug": "acceltra_prime_stock",
-     "ingame": 22,
-     "online": 22
+     "ingame": 20,
+     "online": 20
     }
    ]
   },
@@ -41,30 +41,30 @@
    "set": "Afentis Prime Set",
    "slug": "afentis_prime_set",
    "category": "weapon",
-   "set_price_ingame": 30,
-   "set_price_online": 30,
-   "parts_sum_ingame": 25,
-   "parts_sum_online": 23,
+   "set_price_ingame": 37,
+   "set_price_online": 37,
+   "parts_sum_ingame": 21,
+   "parts_sum_online": 21,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -7,
-   "pct_ingame": -16.7,
-   "pct_online": -23.3,
+   "difference_ingame": -16,
+   "difference_online": -16,
+   "pct_ingame": -43.2,
+   "pct_online": -43.2,
    "parts": [
     {
      "slug": "afentis_prime_barrel",
-     "ingame": 5,
+     "ingame": 3,
      "online": 3
     },
     {
      "slug": "afentis_prime_blade",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "afentis_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "afentis_prime_handle",
@@ -77,24 +77,24 @@
    "set": "Afuris Prime Set",
    "slug": "afuris_prime_set",
    "category": "weapon",
-   "set_price_ingame": 83,
-   "set_price_online": 83,
-   "parts_sum_ingame": 43,
-   "parts_sum_online": 42,
+   "set_price_ingame": 90,
+   "set_price_online": 90,
+   "parts_sum_ingame": 54,
+   "parts_sum_online": 54,
    "missing_parts": 0,
-   "difference_ingame": -40,
-   "difference_online": -41,
-   "pct_ingame": -48.2,
-   "pct_online": -49.4,
+   "difference_ingame": -36,
+   "difference_online": -36,
+   "pct_ingame": -40.0,
+   "pct_online": -40.0,
    "parts": [
     {
      "slug": "afuris_prime_barrel",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "afuris_prime_blueprint",
-     "ingame": 4,
+     "ingame": 3,
      "online": 3
     },
     {
@@ -104,8 +104,8 @@
     },
     {
      "slug": "afuris_prime_receiver",
-     "ingame": 29,
-     "online": 29
+     "ingame": 39,
+     "online": 39
     }
    ]
   },
@@ -113,35 +113,35 @@
    "set": "Akarius Prime Set",
    "slug": "akarius_prime_set",
    "category": "weapon",
-   "set_price_ingame": 80,
-   "set_price_online": 80,
-   "parts_sum_ingame": 44,
-   "parts_sum_online": 44,
+   "set_price_ingame": 89,
+   "set_price_online": 89,
+   "parts_sum_ingame": 61,
+   "parts_sum_online": 50,
    "missing_parts": 0,
-   "difference_ingame": -36,
-   "difference_online": -36,
-   "pct_ingame": -45.0,
-   "pct_online": -45.0,
+   "difference_ingame": -28,
+   "difference_online": -39,
+   "pct_ingame": -31.5,
+   "pct_online": -43.8,
    "parts": [
     {
      "slug": "akarius_prime_barrel",
-     "ingame": 7,
-     "online": 7
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "akarius_prime_blueprint",
-     "ingame": 10,
+     "ingame": 14,
      "online": 10
     },
     {
      "slug": "akarius_prime_link",
-     "ingame": 3,
+     "ingame": 4,
      "online": 3
     },
     {
      "slug": "akarius_prime_receiver",
-     "ingame": 24,
-     "online": 24
+     "ingame": 34,
+     "online": 28
     }
    ]
   },
@@ -149,25 +149,25 @@
    "set": "Akbolto Prime Set",
    "slug": "akbolto_prime_set",
    "category": "weapon",
-   "set_price_ingame": 60,
-   "set_price_online": 60,
-   "parts_sum_ingame": 36,
-   "parts_sum_online": 36,
+   "set_price_ingame": 65,
+   "set_price_online": 65,
+   "parts_sum_ingame": 78,
+   "parts_sum_online": 48,
    "missing_parts": 0,
-   "difference_ingame": -24,
-   "difference_online": -24,
-   "pct_ingame": -40.0,
-   "pct_online": -40.0,
+   "difference_ingame": 13,
+   "difference_online": -17,
+   "pct_ingame": 20.0,
+   "pct_online": -26.2,
    "parts": [
     {
      "slug": "akbolto_prime_barrel",
-     "ingame": 7,
-     "online": 7
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "akbolto_prime_blueprint",
-     "ingame": 2,
-     "online": 2
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "akbolto_prime_link",
@@ -176,8 +176,8 @@
     },
     {
      "slug": "akbolto_prime_receiver",
-     "ingame": 22,
-     "online": 22
+     "ingame": 60,
+     "online": 30
     }
    ]
   },
@@ -185,15 +185,15 @@
    "set": "Akbronco Prime Set",
    "slug": "akbronco_prime_set",
    "category": "weapon",
-   "set_price_ingame": 8,
-   "set_price_online": 8,
+   "set_price_ingame": 9,
+   "set_price_online": 9,
    "parts_sum_ingame": 3,
    "parts_sum_online": 3,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -5,
-   "pct_ingame": -62.5,
-   "pct_online": -62.5,
+   "difference_ingame": -6,
+   "difference_online": -6,
+   "pct_ingame": -66.7,
+   "pct_online": -66.7,
    "parts": [
     {
      "slug": "akbronco_prime_blueprint",
@@ -211,35 +211,35 @@
    "set": "Akjagara Prime Set",
    "slug": "akjagara_prime_set",
    "category": "weapon",
-   "set_price_ingame": 100,
-   "set_price_online": 100,
-   "parts_sum_ingame": 44,
-   "parts_sum_online": 35,
+   "set_price_ingame": 90,
+   "set_price_online": 90,
+   "parts_sum_ingame": 49,
+   "parts_sum_online": 46,
    "missing_parts": 0,
-   "difference_ingame": -56,
-   "difference_online": -65,
-   "pct_ingame": -56.0,
-   "pct_online": -65.0,
+   "difference_ingame": -41,
+   "difference_online": -44,
+   "pct_ingame": -45.6,
+   "pct_online": -48.9,
    "parts": [
     {
      "slug": "akjagara_prime_barrel",
-     "ingame": 26,
-     "online": 20
+     "ingame": 28,
+     "online": 27
     },
     {
      "slug": "akjagara_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "akjagara_prime_link",
-     "ingame": 5,
+     "ingame": 6,
      "online": 4
     },
     {
      "slug": "akjagara_prime_receiver",
      "ingame": 10,
-     "online": 8
+     "online": 10
     }
    ]
   },
@@ -247,25 +247,25 @@
    "set": "Aklex Prime Set",
    "slug": "aklex_prime_set",
    "category": "weapon",
-   "set_price_ingame": 34,
-   "set_price_online": 34,
-   "parts_sum_ingame": 41,
-   "parts_sum_online": 41,
+   "set_price_ingame": 35,
+   "set_price_online": 35,
+   "parts_sum_ingame": 34,
+   "parts_sum_online": 34,
    "missing_parts": 0,
-   "difference_ingame": 7,
-   "difference_online": 7,
-   "pct_ingame": 20.6,
-   "pct_online": 20.6,
+   "difference_ingame": -1,
+   "difference_online": -1,
+   "pct_ingame": -2.9,
+   "pct_online": -2.9,
    "parts": [
     {
      "slug": "aklex_prime_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "aklex_prime_link",
-     "ingame": 35,
-     "online": 35
+     "ingame": 29,
+     "online": 29
     }
    ]
   },
@@ -275,23 +275,23 @@
    "category": "weapon",
    "set_price_ingame": 23,
    "set_price_online": 23,
-   "parts_sum_ingame": 29,
-   "parts_sum_online": 29,
+   "parts_sum_ingame": 23,
+   "parts_sum_online": 23,
    "missing_parts": 0,
-   "difference_ingame": 6,
-   "difference_online": 6,
-   "pct_ingame": 26.1,
-   "pct_online": 26.1,
+   "difference_ingame": 0,
+   "difference_online": 0,
+   "pct_ingame": 0.0,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "akmagnus_prime_blueprint",
-     "ingame": 19,
-     "online": 19
+     "ingame": 14,
+     "online": 14
     },
     {
      "slug": "akmagnus_prime_link",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     }
    ]
   },
@@ -300,19 +300,19 @@
    "slug": "aksomati_prime_set",
    "category": "weapon",
    "set_price_ingame": 90,
-   "set_price_online": 90,
-   "parts_sum_ingame": 46,
-   "parts_sum_online": 46,
+   "set_price_online": 85,
+   "parts_sum_ingame": 64,
+   "parts_sum_online": 64,
    "missing_parts": 0,
-   "difference_ingame": -44,
-   "difference_online": -44,
-   "pct_ingame": -48.9,
-   "pct_online": -48.9,
+   "difference_ingame": -26,
+   "difference_online": -21,
+   "pct_ingame": -28.9,
+   "pct_online": -24.7,
    "parts": [
     {
      "slug": "aksomati_prime_barrel",
-     "ingame": 9,
-     "online": 9
+     "ingame": 28,
+     "online": 28
     },
     {
      "slug": "aksomati_prime_blueprint",
@@ -321,13 +321,13 @@
     },
     {
      "slug": "aksomati_prime_link",
-     "ingame": 28,
-     "online": 28
+     "ingame": 22,
+     "online": 22
     },
     {
      "slug": "aksomati_prime_receiver",
-     "ingame": 5,
-     "online": 5
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -335,15 +335,15 @@
    "set": "Akstiletto Prime Set",
    "slug": "akstiletto_prime_set",
    "category": "weapon",
-   "set_price_ingame": 105,
-   "set_price_online": 105,
-   "parts_sum_ingame": 75,
-   "parts_sum_online": 74,
+   "set_price_ingame": 110,
+   "set_price_online": 110,
+   "parts_sum_ingame": 65,
+   "parts_sum_online": 65,
    "missing_parts": 0,
-   "difference_ingame": -30,
-   "difference_online": -31,
-   "pct_ingame": -28.6,
-   "pct_online": -29.5,
+   "difference_ingame": -45,
+   "difference_online": -45,
+   "pct_ingame": -40.9,
+   "pct_online": -40.9,
    "parts": [
     {
      "slug": "akstiletto_prime_barrel",
@@ -352,18 +352,18 @@
     },
     {
      "slug": "akstiletto_prime_blueprint",
-     "ingame": 15,
-     "online": 15
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "akstiletto_prime_link",
      "ingame": 10,
-     "online": 9
+     "online": 10
     },
     {
      "slug": "akstiletto_prime_receiver",
-     "ingame": 30,
-     "online": 30
+     "ingame": 15,
+     "online": 15
     }
    ]
   },
@@ -371,25 +371,25 @@
    "set": "Akvasto Prime Set",
    "slug": "akvasto_prime_set",
    "category": "weapon",
-   "set_price_ingame": 59,
-   "set_price_online": 59,
-   "parts_sum_ingame": 54,
-   "parts_sum_online": 51,
+   "set_price_ingame": 50,
+   "set_price_online": 50,
+   "parts_sum_ingame": 50,
+   "parts_sum_online": 50,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -8,
-   "pct_ingame": -8.5,
-   "pct_online": -13.6,
+   "difference_ingame": 0,
+   "difference_online": 0,
+   "pct_ingame": 0.0,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "akvasto_prime_blueprint",
-     "ingame": 39,
-     "online": 39
+     "ingame": 35,
+     "online": 35
     },
     {
      "slug": "akvasto_prime_link",
      "ingame": 15,
-     "online": 12
+     "online": 15
     }
    ]
   },
@@ -397,15 +397,15 @@
    "set": "Alternox Prime Set",
    "slug": "alternox_prime_set",
    "category": "weapon",
-   "set_price_ingame": 15,
-   "set_price_online": 15,
-   "parts_sum_ingame": 15,
-   "parts_sum_online": 15,
+   "set_price_ingame": 19,
+   "set_price_online": 19,
+   "parts_sum_ingame": 16,
+   "parts_sum_online": 16,
    "missing_parts": 0,
-   "difference_ingame": 0,
-   "difference_online": 0,
-   "pct_ingame": 0.0,
-   "pct_online": 0.0,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -15.8,
+   "pct_online": -15.8,
    "parts": [
     {
      "slug": "alternox_prime_barrel",
@@ -424,8 +424,8 @@
     },
     {
      "slug": "alternox_prime_stock",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -435,13 +435,13 @@
    "category": "weapon",
    "set_price_ingame": 39,
    "set_price_online": 39,
-   "parts_sum_ingame": 27,
-   "parts_sum_online": 27,
+   "parts_sum_ingame": 28,
+   "parts_sum_online": 28,
    "missing_parts": 0,
-   "difference_ingame": -12,
-   "difference_online": -12,
-   "pct_ingame": -30.8,
-   "pct_online": -30.8,
+   "difference_ingame": -11,
+   "difference_online": -11,
+   "pct_ingame": -28.2,
+   "pct_online": -28.2,
    "parts": [
     {
      "slug": "ankyros_prime_blade",
@@ -450,13 +450,13 @@
     },
     {
      "slug": "ankyros_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "ankyros_prime_gauntlet",
-     "ingame": 9,
-     "online": 9
+     "ingame": 12,
+     "online": 12
     }
    ]
   },
@@ -464,15 +464,15 @@
    "set": "Ash Prime Set",
    "slug": "ash_prime_set",
    "category": "warframe",
-   "set_price_ingame": 35,
-   "set_price_online": 35,
-   "parts_sum_ingame": 38,
-   "parts_sum_online": 37,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
+   "parts_sum_ingame": 32,
+   "parts_sum_online": 31,
    "missing_parts": 0,
-   "difference_ingame": 3,
-   "difference_online": 2,
-   "pct_ingame": 8.6,
-   "pct_online": 5.7,
+   "difference_ingame": -8,
+   "difference_online": -9,
+   "pct_ingame": -20.0,
+   "pct_online": -22.5,
    "parts": [
     {
      "slug": "ash_prime_blueprint",
@@ -481,8 +481,8 @@
     },
     {
      "slug": "ash_prime_chassis_blueprint",
-     "ingame": 10,
-     "online": 9
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "ash_prime_neuroptics_blueprint",
@@ -491,8 +491,8 @@
     },
     {
      "slug": "ash_prime_systems_blueprint",
-     "ingame": 13,
-     "online": 13
+     "ingame": 10,
+     "online": 9
     }
    ]
   },
@@ -502,33 +502,33 @@
    "category": "weapon",
    "set_price_ingame": 40,
    "set_price_online": 40,
-   "parts_sum_ingame": 36,
+   "parts_sum_ingame": 44,
    "parts_sum_online": 35,
    "missing_parts": 0,
-   "difference_ingame": -4,
+   "difference_ingame": 4,
    "difference_online": -5,
-   "pct_ingame": -10.0,
+   "pct_ingame": 10.0,
    "pct_online": -12.5,
    "parts": [
     {
      "slug": "astilla_prime_barrel",
-     "ingame": 19,
-     "online": 19
+     "ingame": 26,
+     "online": 18
     },
     {
      "slug": "astilla_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "astilla_prime_receiver",
      "ingame": 8,
-     "online": 8
+     "online": 7
     },
     {
      "slug": "astilla_prime_stock",
      "ingame": 5,
-     "online": 4
+     "online": 5
     }
    ]
   },
@@ -536,25 +536,25 @@
    "set": "Athodai Prime Set",
    "slug": "athodai_prime_set",
    "category": "weapon",
-   "set_price_ingame": 15,
-   "set_price_online": 15,
-   "parts_sum_ingame": 16,
-   "parts_sum_online": 16,
+   "set_price_ingame": 19,
+   "set_price_online": 19,
+   "parts_sum_ingame": 14,
+   "parts_sum_online": 14,
    "missing_parts": 0,
-   "difference_ingame": 1,
-   "difference_online": 1,
-   "pct_ingame": 6.7,
-   "pct_online": 6.7,
+   "difference_ingame": -5,
+   "difference_online": -5,
+   "pct_ingame": -26.3,
+   "pct_online": -26.3,
    "parts": [
     {
      "slug": "athodai_prime_barrel",
-     "ingame": 9,
-     "online": 9
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "athodai_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "athodai_prime_receiver",
@@ -567,19 +567,19 @@
    "set": "Atlas Prime Set",
    "slug": "atlas_prime_set",
    "category": "warframe",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 68,
-   "parts_sum_online": 67,
+   "set_price_ingame": 64,
+   "set_price_online": 64,
+   "parts_sum_ingame": 64,
+   "parts_sum_online": 62,
    "missing_parts": 0,
-   "difference_ingame": 3,
-   "difference_online": 2,
-   "pct_ingame": 4.6,
-   "pct_online": 3.1,
+   "difference_ingame": 0,
+   "difference_online": -2,
+   "pct_ingame": 0.0,
+   "pct_online": -3.1,
    "parts": [
     {
      "slug": "atlas_prime_blueprint",
-     "ingame": 3,
+     "ingame": 4,
      "online": 3
     },
     {
@@ -589,8 +589,8 @@
     },
     {
      "slug": "atlas_prime_neuroptics_blueprint",
-     "ingame": 54,
-     "online": 54
+     "ingame": 49,
+     "online": 49
     },
     {
      "slug": "atlas_prime_systems_blueprint",
@@ -603,20 +603,20 @@
    "set": "Ballistica Prime Set",
    "slug": "ballistica_prime_set",
    "category": "weapon",
-   "set_price_ingame": 58,
-   "set_price_online": 58,
-   "parts_sum_ingame": 46,
-   "parts_sum_online": 45,
+   "set_price_ingame": 50,
+   "set_price_online": 50,
+   "parts_sum_ingame": 39,
+   "parts_sum_online": 35,
    "missing_parts": 0,
-   "difference_ingame": -12,
-   "difference_online": -13,
-   "pct_ingame": -20.7,
-   "pct_online": -22.4,
+   "difference_ingame": -11,
+   "difference_online": -15,
+   "pct_ingame": -22.0,
+   "pct_online": -30.0,
    "parts": [
     {
      "slug": "ballistica_prime_blueprint",
-     "ingame": 19,
-     "online": 19
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "ballistica_prime_lower_limb",
@@ -625,18 +625,18 @@
     },
     {
      "slug": "ballistica_prime_receiver",
-     "ingame": 7,
-     "online": 7
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "ballistica_prime_string",
-     "ingame": 6,
-     "online": 6
+     "ingame": 8,
+     "online": 5
     },
     {
      "slug": "ballistica_prime_upper_limb",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     }
    ]
   },
@@ -644,15 +644,15 @@
    "set": "Banshee Prime Set",
    "slug": "banshee_prime_set",
    "category": "warframe",
-   "set_price_ingame": 64,
-   "set_price_online": 64,
-   "parts_sum_ingame": 68,
-   "parts_sum_online": 67,
+   "set_price_ingame": 63,
+   "set_price_online": 63,
+   "parts_sum_ingame": 65,
+   "parts_sum_online": 64,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": 3,
-   "pct_ingame": 6.2,
-   "pct_online": 4.7,
+   "difference_ingame": 2,
+   "difference_online": 1,
+   "pct_ingame": 3.2,
+   "pct_online": 1.6,
    "parts": [
     {
      "slug": "banshee_prime_blueprint",
@@ -671,8 +671,8 @@
     },
     {
      "slug": "banshee_prime_systems_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 22,
+     "online": 22
     }
    ]
   },
@@ -682,28 +682,28 @@
    "category": "warframe",
    "set_price_ingame": 44,
    "set_price_online": 44,
-   "parts_sum_ingame": 39,
-   "parts_sum_online": 35,
+   "parts_sum_ingame": 41,
+   "parts_sum_online": 41,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -9,
-   "pct_ingame": -11.4,
-   "pct_online": -20.5,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -6.8,
+   "pct_online": -6.8,
    "parts": [
     {
      "slug": "baruuk_prime_blueprint",
-     "ingame": 12,
-     "online": 12
+     "ingame": 14,
+     "online": 14
     },
     {
      "slug": "baruuk_prime_chassis_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "baruuk_prime_neuroptics_blueprint",
-     "ingame": 19,
-     "online": 15
+     "ingame": 18,
+     "online": 18
     },
     {
      "slug": "baruuk_prime_systems_blueprint",
@@ -716,35 +716,35 @@
    "set": "Baza Prime Set",
    "slug": "baza_prime_set",
    "category": "weapon",
-   "set_price_ingame": 54,
-   "set_price_online": 54,
-   "parts_sum_ingame": 47,
-   "parts_sum_online": 44,
+   "set_price_ingame": 50,
+   "set_price_online": 50,
+   "parts_sum_ingame": 38,
+   "parts_sum_online": 38,
    "missing_parts": 0,
-   "difference_ingame": -7,
-   "difference_online": -10,
-   "pct_ingame": -13.0,
-   "pct_online": -18.5,
+   "difference_ingame": -12,
+   "difference_online": -12,
+   "pct_ingame": -24.0,
+   "pct_online": -24.0,
    "parts": [
     {
      "slug": "baza_prime_barrel",
-     "ingame": 4,
-     "online": 4
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "baza_prime_blueprint",
-     "ingame": 9,
-     "online": 6
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "baza_prime_receiver",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "baza_prime_stock",
-     "ingame": 30,
-     "online": 30
+     "ingame": 23,
+     "online": 23
     }
    ]
   },
@@ -752,30 +752,30 @@
    "set": "Bo Prime Set",
    "slug": "bo_prime_set",
    "category": "weapon",
-   "set_price_ingame": 55,
-   "set_price_online": 55,
-   "parts_sum_ingame": 29,
-   "parts_sum_online": 29,
+   "set_price_ingame": 49,
+   "set_price_online": 49,
+   "parts_sum_ingame": 32,
+   "parts_sum_online": 32,
    "missing_parts": 0,
-   "difference_ingame": -26,
-   "difference_online": -26,
-   "pct_ingame": -47.3,
-   "pct_online": -47.3,
+   "difference_ingame": -17,
+   "difference_online": -17,
+   "pct_ingame": -34.7,
+   "pct_online": -34.7,
    "parts": [
     {
      "slug": "bo_prime_blueprint",
-     "ingame": 8,
-     "online": 8
-    },
-    {
-     "slug": "bo_prime_handle",
      "ingame": 9,
      "online": 9
     },
     {
+     "slug": "bo_prime_handle",
+     "ingame": 10,
+     "online": 10
+    },
+    {
      "slug": "bo_prime_ornament",
-     "ingame": 12,
-     "online": 12
+     "ingame": 13,
+     "online": 13
     }
    ]
   },
@@ -783,35 +783,35 @@
    "set": "Boar Prime Set",
    "slug": "boar_prime_set",
    "category": "weapon",
-   "set_price_ingame": 70,
-   "set_price_online": 70,
-   "parts_sum_ingame": 68,
-   "parts_sum_online": 68,
+   "set_price_ingame": 75,
+   "set_price_online": 75,
+   "parts_sum_ingame": 82,
+   "parts_sum_online": 69,
    "missing_parts": 0,
-   "difference_ingame": -2,
-   "difference_online": -2,
-   "pct_ingame": -2.9,
-   "pct_online": -2.9,
+   "difference_ingame": 7,
+   "difference_online": -6,
+   "pct_ingame": 9.3,
+   "pct_online": -8.0,
    "parts": [
     {
      "slug": "boar_prime_barrel",
-     "ingame": 17,
-     "online": 17
+     "ingame": 30,
+     "online": 20
     },
     {
      "slug": "boar_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 8
     },
     {
      "slug": "boar_prime_receiver",
-     "ingame": 13,
-     "online": 13
+     "ingame": 14,
+     "online": 12
     },
     {
      "slug": "boar_prime_stock",
-     "ingame": 28,
-     "online": 28
+     "ingame": 29,
+     "online": 29
     }
    ]
   },
@@ -819,25 +819,25 @@
    "set": "Boltor Prime Set",
    "slug": "boltor_prime_set",
    "category": "weapon",
-   "set_price_ingame": 35,
-   "set_price_online": 35,
-   "parts_sum_ingame": 37,
-   "parts_sum_online": 37,
+   "set_price_ingame": 38,
+   "set_price_online": 38,
+   "parts_sum_ingame": 32,
+   "parts_sum_online": 32,
    "missing_parts": 0,
-   "difference_ingame": 2,
-   "difference_online": 2,
-   "pct_ingame": 5.7,
-   "pct_online": 5.7,
+   "difference_ingame": -6,
+   "difference_online": -6,
+   "pct_ingame": -15.8,
+   "pct_online": -15.8,
    "parts": [
     {
      "slug": "boltor_prime_barrel",
-     "ingame": 9,
-     "online": 9
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "boltor_prime_blueprint",
-     "ingame": 14,
-     "online": 14
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "boltor_prime_receiver",
@@ -855,15 +855,15 @@
    "set": "Braton Prime Set",
    "slug": "braton_prime_set",
    "category": "weapon",
-   "set_price_ingame": 4,
-   "set_price_online": 4,
-   "parts_sum_ingame": 8,
+   "set_price_ingame": 5,
+   "set_price_online": 5,
+   "parts_sum_ingame": 7,
    "parts_sum_online": 7,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": 3,
-   "pct_ingame": 100.0,
-   "pct_online": 75.0,
+   "difference_ingame": 2,
+   "difference_online": 2,
+   "pct_ingame": 40.0,
+   "pct_online": 40.0,
    "parts": [
     {
      "slug": "braton_prime_barrel",
@@ -872,7 +872,7 @@
     },
     {
      "slug": "braton_prime_blueprint",
-     "ingame": 2,
+     "ingame": 1,
      "online": 1
     },
     {
@@ -891,19 +891,19 @@
    "set": "Bronco Prime Set",
    "slug": "bronco_prime_set",
    "category": "weapon",
-   "set_price_ingame": 4,
-   "set_price_online": 4,
-   "parts_sum_ingame": 4,
+   "set_price_ingame": 8,
+   "set_price_online": 6,
+   "parts_sum_ingame": 5,
    "parts_sum_online": 4,
    "missing_parts": 0,
-   "difference_ingame": 0,
-   "difference_online": 0,
-   "pct_ingame": 0.0,
-   "pct_online": 0.0,
+   "difference_ingame": -3,
+   "difference_online": -2,
+   "pct_ingame": -37.5,
+   "pct_online": -33.3,
    "parts": [
     {
      "slug": "bronco_prime_barrel",
-     "ingame": 1,
+     "ingame": 2,
      "online": 1
     },
     {
@@ -924,23 +924,23 @@
    "category": "weapon",
    "set_price_ingame": 9,
    "set_price_online": 9,
-   "parts_sum_ingame": 10,
-   "parts_sum_online": 9,
+   "parts_sum_ingame": 11,
+   "parts_sum_online": 11,
    "missing_parts": 0,
-   "difference_ingame": 1,
-   "difference_online": 0,
-   "pct_ingame": 11.1,
-   "pct_online": 0.0,
+   "difference_ingame": 2,
+   "difference_online": 2,
+   "pct_ingame": 22.2,
+   "pct_online": 22.2,
    "parts": [
     {
      "slug": "burston_prime_barrel",
-     "ingame": 3,
-     "online": 2
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "burston_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "burston_prime_receiver",
@@ -958,15 +958,15 @@
    "set": "Caliban Prime Set",
    "slug": "caliban_prime_set",
    "category": "warframe",
-   "set_price_ingame": 20,
-   "set_price_online": 20,
-   "parts_sum_ingame": 17,
-   "parts_sum_online": 17,
+   "set_price_ingame": 25,
+   "set_price_online": 25,
+   "parts_sum_ingame": 27,
+   "parts_sum_online": 24,
    "missing_parts": 0,
-   "difference_ingame": -3,
-   "difference_online": -3,
-   "pct_ingame": -15.0,
-   "pct_online": -15.0,
+   "difference_ingame": 2,
+   "difference_online": -1,
+   "pct_ingame": 8.0,
+   "pct_online": -4.0,
    "parts": [
     {
      "slug": "caliban_prime_blueprint",
@@ -980,13 +980,13 @@
     },
     {
      "slug": "caliban_prime_neuroptics_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "caliban_prime_systems_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 13,
+     "online": 10
     }
    ]
   },
@@ -996,33 +996,33 @@
    "category": "companion",
    "set_price_ingame": 70,
    "set_price_online": 70,
-   "parts_sum_ingame": 54,
-   "parts_sum_online": 54,
+   "parts_sum_ingame": 50,
+   "parts_sum_online": 48,
    "missing_parts": 0,
-   "difference_ingame": -16,
-   "difference_online": -16,
-   "pct_ingame": -22.9,
-   "pct_online": -22.9,
+   "difference_ingame": -20,
+   "difference_online": -22,
+   "pct_ingame": -28.6,
+   "pct_online": -31.4,
    "parts": [
     {
      "slug": "carrier_prime_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 9,
+     "online": 7
     },
     {
      "slug": "carrier_prime_carapace",
-     "ingame": 12,
-     "online": 12
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "carrier_prime_cerebrum",
-     "ingame": 28,
-     "online": 28
+     "ingame": 25,
+     "online": 25
     },
     {
      "slug": "carrier_prime_systems",
-     "ingame": 8,
-     "online": 8
+     "ingame": 7,
+     "online": 7
     }
    ]
   },
@@ -1030,15 +1030,15 @@
    "set": "Cedo Prime Set",
    "slug": "cedo_prime_set",
    "category": "weapon",
-   "set_price_ingame": 20,
-   "set_price_online": 19,
-   "parts_sum_ingame": 19,
+   "set_price_ingame": 15,
+   "set_price_online": 15,
+   "parts_sum_ingame": 16,
    "parts_sum_online": 16,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -3,
-   "pct_ingame": -5.0,
-   "pct_online": -15.8,
+   "difference_ingame": 1,
+   "difference_online": 1,
+   "pct_ingame": 6.7,
+   "pct_online": 6.7,
    "parts": [
     {
      "slug": "cedo_prime_barrel",
@@ -1047,18 +1047,18 @@
     },
     {
      "slug": "cedo_prime_blueprint",
-     "ingame": 8,
+     "ingame": 6,
      "online": 6
     },
     {
      "slug": "cedo_prime_receiver",
-     "ingame": 3,
-     "online": 3
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "cedo_prime_stock",
      "ingame": 5,
-     "online": 4
+     "online": 5
     }
    ]
   },
@@ -1066,15 +1066,15 @@
    "set": "Cernos Prime Set",
    "slug": "cernos_prime_set",
    "category": "weapon",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 57,
+   "set_price_ingame": 58,
+   "set_price_online": 58,
+   "parts_sum_ingame": 79,
    "parts_sum_online": 53,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": -12,
-   "pct_ingame": -12.3,
-   "pct_online": -18.5,
+   "difference_ingame": 21,
+   "difference_online": -5,
+   "pct_ingame": 36.2,
+   "pct_online": -8.6,
    "parts": [
     {
      "slug": "cernos_prime_blueprint",
@@ -1083,12 +1083,12 @@
     },
     {
      "slug": "cernos_prime_grip",
-     "ingame": 9,
-     "online": 8
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "cernos_prime_lower_limb",
-     "ingame": 27,
+     "ingame": 50,
      "online": 24
     },
     {
@@ -1098,8 +1098,8 @@
     },
     {
      "slug": "cernos_prime_upper_limb",
-     "ingame": 8,
-     "online": 8
+     "ingame": 9,
+     "online": 9
     }
    ]
   },
@@ -1107,20 +1107,20 @@
    "set": "Chroma Prime Set",
    "slug": "chroma_prime_set",
    "category": "warframe",
-   "set_price_ingame": 70,
-   "set_price_online": 70,
-   "parts_sum_ingame": 67,
-   "parts_sum_online": 67,
+   "set_price_ingame": 79,
+   "set_price_online": 79,
+   "parts_sum_ingame": 64,
+   "parts_sum_online": 64,
    "missing_parts": 0,
-   "difference_ingame": -3,
-   "difference_online": -3,
-   "pct_ingame": -4.3,
-   "pct_online": -4.3,
+   "difference_ingame": -15,
+   "difference_online": -15,
+   "pct_ingame": -19.0,
+   "pct_online": -19.0,
    "parts": [
     {
      "slug": "chroma_prime_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "chroma_prime_chassis_blueprint",
@@ -1129,13 +1129,13 @@
     },
     {
      "slug": "chroma_prime_neuroptics_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 29,
+     "online": 29
     },
     {
      "slug": "chroma_prime_systems_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 19,
+     "online": 19
     }
    ]
   },
@@ -1143,35 +1143,35 @@
    "set": "Citrine Prime Set",
    "slug": "citrine_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 50,
-   "parts_sum_online": 43,
+   "set_price_ingame": 60,
+   "set_price_online": 60,
+   "parts_sum_ingame": 59,
+   "parts_sum_online": 53,
    "missing_parts": 0,
-   "difference_ingame": 0,
+   "difference_ingame": -1,
    "difference_online": -7,
-   "pct_ingame": 0.0,
-   "pct_online": -14.0,
+   "pct_ingame": -1.7,
+   "pct_online": -11.7,
    "parts": [
     {
      "slug": "citrine_prime_blueprint",
-     "ingame": 14,
-     "online": 10
+     "ingame": 19,
+     "online": 19
     },
     {
      "slug": "citrine_prime_chassis_blueprint",
-     "ingame": 5,
-     "online": 4
+     "ingame": 6,
+     "online": 5
     },
     {
      "slug": "citrine_prime_neuroptics_blueprint",
      "ingame": 25,
-     "online": 25
+     "online": 24
     },
     {
      "slug": "citrine_prime_systems_blueprint",
-     "ingame": 6,
-     "online": 4
+     "ingame": 9,
+     "online": 5
     }
    ]
   },
@@ -1181,33 +1181,33 @@
    "category": "weapon",
    "set_price_ingame": 25,
    "set_price_online": 25,
-   "parts_sum_ingame": 22,
-   "parts_sum_online": 22,
+   "parts_sum_ingame": 32,
+   "parts_sum_online": 32,
    "missing_parts": 0,
-   "difference_ingame": -3,
-   "difference_online": -3,
-   "pct_ingame": -12.0,
-   "pct_online": -12.0,
+   "difference_ingame": 7,
+   "difference_online": 7,
+   "pct_ingame": 28.0,
+   "pct_online": 28.0,
    "parts": [
     {
      "slug": "cobra_and_crane_prime_blade",
-     "ingame": 4,
-     "online": 4
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "cobra_and_crane_prime_blueprint",
-     "ingame": 2,
-     "online": 2
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "cobra_and_crane_prime_guard",
-     "ingame": 12,
-     "online": 12
+     "ingame": 18,
+     "online": 18
     },
     {
      "slug": "cobra_and_crane_prime_hilt",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     }
    ]
   },
@@ -1215,20 +1215,20 @@
    "set": "Corinth Prime Set",
    "slug": "corinth_prime_set",
    "category": "weapon",
-   "set_price_ingame": 69,
-   "set_price_online": 69,
-   "parts_sum_ingame": 72,
-   "parts_sum_online": 72,
+   "set_price_ingame": 65,
+   "set_price_online": 65,
+   "parts_sum_ingame": 69,
+   "parts_sum_online": 69,
    "missing_parts": 0,
-   "difference_ingame": 3,
-   "difference_online": 3,
-   "pct_ingame": 4.3,
-   "pct_online": 4.3,
+   "difference_ingame": 4,
+   "difference_online": 4,
+   "pct_ingame": 6.2,
+   "pct_online": 6.2,
    "parts": [
     {
      "slug": "corinth_prime_barrel",
-     "ingame": 45,
-     "online": 45
+     "ingame": 39,
+     "online": 39
     },
     {
      "slug": "corinth_prime_blueprint",
@@ -1242,8 +1242,8 @@
     },
     {
      "slug": "corinth_prime_stock",
-     "ingame": 17,
-     "online": 17
+     "ingame": 20,
+     "online": 20
     }
    ]
   },
@@ -1251,20 +1251,20 @@
    "set": "Corufell Prime Set",
    "slug": "corufell_prime_set",
    "category": "weapon",
-   "set_price_ingame": 40,
-   "set_price_online": 29,
-   "parts_sum_ingame": 25,
-   "parts_sum_online": 25,
+   "set_price_ingame": 32,
+   "set_price_online": 32,
+   "parts_sum_ingame": 23,
+   "parts_sum_online": 23,
    "missing_parts": 0,
-   "difference_ingame": -15,
-   "difference_online": -4,
-   "pct_ingame": -37.5,
-   "pct_online": -13.8,
+   "difference_ingame": -9,
+   "difference_online": -9,
+   "pct_ingame": -28.1,
+   "pct_online": -28.1,
    "parts": [
     {
      "slug": "corufell_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "corufell_prime_handle",
@@ -1273,13 +1273,13 @@
     },
     {
      "slug": "corufell_prime_receiver",
-     "ingame": 12,
-     "online": 12
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "corufell_prime_stock",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -1287,25 +1287,25 @@
    "set": "Corvas Prime Set",
    "slug": "corvas_prime_set",
    "category": "weapon",
-   "set_price_ingame": 44,
-   "set_price_online": 44,
-   "parts_sum_ingame": 40,
-   "parts_sum_online": 40,
+   "set_price_ingame": 41,
+   "set_price_online": 41,
+   "parts_sum_ingame": 39,
+   "parts_sum_online": 39,
    "missing_parts": 0,
-   "difference_ingame": -4,
-   "difference_online": -4,
-   "pct_ingame": -9.1,
-   "pct_online": -9.1,
+   "difference_ingame": -2,
+   "difference_online": -2,
+   "pct_ingame": -4.9,
+   "pct_online": -4.9,
    "parts": [
     {
      "slug": "corvas_prime_barrel",
-     "ingame": 24,
-     "online": 24
+     "ingame": 23,
+     "online": 23
     },
     {
      "slug": "corvas_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "corvas_prime_receiver",
@@ -1314,8 +1314,8 @@
     },
     {
      "slug": "corvas_prime_stock",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     }
    ]
   },
@@ -1323,35 +1323,35 @@
    "set": "Daikyu Prime Set",
    "slug": "daikyu_prime_set",
    "category": "weapon",
-   "set_price_ingame": 14,
-   "set_price_online": 10,
-   "parts_sum_ingame": 16,
-   "parts_sum_online": 15,
+   "set_price_ingame": 15,
+   "set_price_online": 15,
+   "parts_sum_ingame": 18,
+   "parts_sum_online": 18,
    "missing_parts": 0,
-   "difference_ingame": 2,
-   "difference_online": 5,
-   "pct_ingame": 14.3,
-   "pct_online": 50.0,
+   "difference_ingame": 3,
+   "difference_online": 3,
+   "pct_ingame": 20.0,
+   "pct_online": 20.0,
    "parts": [
     {
      "slug": "daikyu_prime_blueprint",
      "ingame": 2,
-     "online": 1
-    },
-    {
-     "slug": "daikyu_prime_grip",
-     "ingame": 7,
-     "online": 7
-    },
-    {
-     "slug": "daikyu_prime_lower_limb",
-     "ingame": 2,
      "online": 2
     },
     {
-     "slug": "daikyu_prime_string",
+     "slug": "daikyu_prime_grip",
+     "ingame": 9,
+     "online": 9
+    },
+    {
+     "slug": "daikyu_prime_lower_limb",
      "ingame": 3,
      "online": 3
+    },
+    {
+     "slug": "daikyu_prime_string",
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "daikyu_prime_upper_limb",
@@ -1364,25 +1364,25 @@
    "set": "Dakra Prime Set",
    "slug": "dakra_prime_set",
    "category": "weapon",
-   "set_price_ingame": 28,
-   "set_price_online": 28,
+   "set_price_ingame": 30,
+   "set_price_online": 30,
    "parts_sum_ingame": 27,
    "parts_sum_online": 27,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -1,
-   "pct_ingame": -3.6,
-   "pct_online": -3.6,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -10.0,
+   "pct_online": -10.0,
    "parts": [
     {
      "slug": "dakra_prime_blade",
-     "ingame": 12,
-     "online": 12
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "dakra_prime_blueprint",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "dakra_prime_handle",
@@ -1395,15 +1395,15 @@
    "set": "Destreza Prime Set",
    "slug": "destreza_prime_set",
    "category": "weapon",
-   "set_price_ingame": 89,
-   "set_price_online": 84,
-   "parts_sum_ingame": 74,
-   "parts_sum_online": 74,
+   "set_price_ingame": 90,
+   "set_price_online": 90,
+   "parts_sum_ingame": 77,
+   "parts_sum_online": 77,
    "missing_parts": 0,
-   "difference_ingame": -15,
-   "difference_online": -10,
-   "pct_ingame": -16.9,
-   "pct_online": -11.9,
+   "difference_ingame": -13,
+   "difference_online": -13,
+   "pct_ingame": -14.4,
+   "pct_online": -14.4,
    "parts": [
     {
      "slug": "destreza_prime_blade",
@@ -1412,8 +1412,8 @@
     },
     {
      "slug": "destreza_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "destreza_prime_handle",
@@ -1426,25 +1426,25 @@
    "set": "Dethcube Prime Set",
    "slug": "dethcube_prime_set",
    "category": "companion",
-   "set_price_ingame": 70,
-   "set_price_online": 70,
-   "parts_sum_ingame": 63,
-   "parts_sum_online": 59,
+   "set_price_ingame": 75,
+   "set_price_online": 75,
+   "parts_sum_ingame": 65,
+   "parts_sum_online": 58,
    "missing_parts": 0,
-   "difference_ingame": -7,
-   "difference_online": -11,
-   "pct_ingame": -10.0,
-   "pct_online": -15.7,
+   "difference_ingame": -10,
+   "difference_online": -17,
+   "pct_ingame": -13.3,
+   "pct_online": -22.7,
    "parts": [
     {
      "slug": "dethcube_prime_blueprint",
-     "ingame": 24,
-     "online": 20
+     "ingame": 25,
+     "online": 18
     },
     {
      "slug": "dethcube_prime_carapace",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "dethcube_prime_cerebrum",
@@ -1462,20 +1462,20 @@
    "set": "Dual Kamas Prime Set",
    "slug": "dual_kamas_prime_set",
    "category": "weapon",
-   "set_price_ingame": 90,
-   "set_price_online": 90,
+   "set_price_ingame": 85,
+   "set_price_online": 85,
    "parts_sum_ingame": 52,
    "parts_sum_online": 52,
    "missing_parts": 0,
-   "difference_ingame": -38,
-   "difference_online": -38,
-   "pct_ingame": -42.2,
-   "pct_online": -42.2,
+   "difference_ingame": -33,
+   "difference_online": -33,
+   "pct_ingame": -38.8,
+   "pct_online": -38.8,
    "parts": [
     {
      "slug": "dual_kamas_prime_blade",
-     "ingame": 39,
-     "online": 39
+     "ingame": 40,
+     "online": 40
     },
     {
      "slug": "dual_kamas_prime_blueprint",
@@ -1484,8 +1484,8 @@
     },
     {
      "slug": "dual_kamas_prime_handle",
-     "ingame": 8,
-     "online": 8
+     "ingame": 7,
+     "online": 7
     }
    ]
   },
@@ -1493,30 +1493,30 @@
    "set": "Dual Keres Prime Set",
    "slug": "dual_keres_prime_set",
    "category": "weapon",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 20,
-   "parts_sum_online": 20,
+   "set_price_ingame": 58,
+   "set_price_online": 58,
+   "parts_sum_ingame": 26,
+   "parts_sum_online": 26,
    "missing_parts": 0,
-   "difference_ingame": -45,
-   "difference_online": -45,
-   "pct_ingame": -69.2,
-   "pct_online": -69.2,
+   "difference_ingame": -32,
+   "difference_online": -32,
+   "pct_ingame": -55.2,
+   "pct_online": -55.2,
    "parts": [
     {
      "slug": "dual_keres_prime_blade",
-     "ingame": 5,
-     "online": 5
-    },
-    {
-     "slug": "dual_keres_prime_blueprint",
      "ingame": 9,
      "online": 9
     },
     {
+     "slug": "dual_keres_prime_blueprint",
+     "ingame": 12,
+     "online": 12
+    },
+    {
      "slug": "dual_keres_prime_handle",
-     "ingame": 6,
-     "online": 6
+     "ingame": 5,
+     "online": 5
     }
    ]
   },
@@ -1524,20 +1524,20 @@
    "set": "Dual Zoren Prime Set",
    "slug": "dual_zoren_prime_set",
    "category": "weapon",
-   "set_price_ingame": 23,
-   "set_price_online": 23,
-   "parts_sum_ingame": 12,
-   "parts_sum_online": 12,
+   "set_price_ingame": 25,
+   "set_price_online": 25,
+   "parts_sum_ingame": 18,
+   "parts_sum_online": 18,
    "missing_parts": 0,
-   "difference_ingame": -11,
-   "difference_online": -11,
-   "pct_ingame": -47.8,
-   "pct_online": -47.8,
+   "difference_ingame": -7,
+   "difference_online": -7,
+   "pct_ingame": -28.0,
+   "pct_online": -28.0,
    "parts": [
     {
      "slug": "dual_zoren_prime_blade",
-     "ingame": 8,
-     "online": 8
+     "ingame": 14,
+     "online": 14
     },
     {
      "slug": "dual_zoren_prime_blueprint",
@@ -1555,15 +1555,15 @@
    "set": "Ember Prime Set",
    "slug": "ember_prime_set",
    "category": "warframe",
-   "set_price_ingame": 35,
-   "set_price_online": 35,
-   "parts_sum_ingame": 37,
+   "set_price_ingame": 39,
+   "set_price_online": 39,
+   "parts_sum_ingame": 35,
    "parts_sum_online": 34,
    "missing_parts": 0,
-   "difference_ingame": 2,
-   "difference_online": -1,
-   "pct_ingame": 5.7,
-   "pct_online": -2.9,
+   "difference_ingame": -4,
+   "difference_online": -5,
+   "pct_ingame": -10.3,
+   "pct_online": -12.8,
    "parts": [
     {
      "slug": "ember_prime_blueprint",
@@ -1573,12 +1573,12 @@
     {
      "slug": "ember_prime_chassis_blueprint",
      "ingame": 7,
-     "online": 6
+     "online": 7
     },
     {
      "slug": "ember_prime_neuroptics_blueprint",
-     "ingame": 8,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "ember_prime_systems_blueprint",
@@ -1591,15 +1591,15 @@
    "set": "Epitaph Prime Set",
    "slug": "epitaph_prime_set",
    "category": "weapon",
-   "set_price_ingame": 16,
-   "set_price_online": 15,
-   "parts_sum_ingame": 17,
+   "set_price_ingame": 20,
+   "set_price_online": 18,
+   "parts_sum_ingame": 16,
    "parts_sum_online": 16,
    "missing_parts": 0,
-   "difference_ingame": 1,
-   "difference_online": 1,
-   "pct_ingame": 6.2,
-   "pct_online": 6.7,
+   "difference_ingame": -4,
+   "difference_online": -2,
+   "pct_ingame": -20.0,
+   "pct_online": -11.1,
    "parts": [
     {
      "slug": "epitaph_prime_barrel",
@@ -1608,13 +1608,13 @@
     },
     {
      "slug": "epitaph_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "epitaph_prime_receiver",
-     "ingame": 10,
-     "online": 9
+     "ingame": 8,
+     "online": 8
     }
    ]
   },
@@ -1622,15 +1622,15 @@
    "set": "Equinox Prime Set",
    "slug": "equinox_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 55,
-   "parts_sum_online": 54,
+   "set_price_ingame": 59,
+   "set_price_online": 59,
+   "parts_sum_ingame": 49,
+   "parts_sum_online": 46,
    "missing_parts": 0,
-   "difference_ingame": 5,
-   "difference_online": 4,
-   "pct_ingame": 10.0,
-   "pct_online": 8.0,
+   "difference_ingame": -10,
+   "difference_online": -13,
+   "pct_ingame": -16.9,
+   "pct_online": -22.0,
    "parts": [
     {
      "slug": "equinox_prime_blueprint",
@@ -1640,17 +1640,17 @@
     {
      "slug": "equinox_prime_chassis_blueprint",
      "ingame": 4,
-     "online": 4
+     "online": 3
     },
     {
      "slug": "equinox_prime_neuroptics_blueprint",
-     "ingame": 7,
+     "ingame": 6,
      "online": 6
     },
     {
      "slug": "equinox_prime_systems_blueprint",
-     "ingame": 35,
-     "online": 35
+     "ingame": 30,
+     "online": 28
     }
    ]
   },
@@ -1660,13 +1660,13 @@
    "category": "weapon",
    "set_price_ingame": 39,
    "set_price_online": 39,
-   "parts_sum_ingame": 43,
-   "parts_sum_online": 43,
+   "parts_sum_ingame": 49,
+   "parts_sum_online": 49,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": 4,
-   "pct_ingame": 10.3,
-   "pct_online": 10.3,
+   "difference_ingame": 10,
+   "difference_online": 10,
+   "pct_ingame": 25.6,
+   "pct_online": 25.6,
    "parts": [
     {
      "slug": "euphona_prime_barrel",
@@ -1680,8 +1680,8 @@
     },
     {
      "slug": "euphona_prime_receiver",
-     "ingame": 34,
-     "online": 34
+     "ingame": 40,
+     "online": 40
     }
    ]
   },
@@ -1689,20 +1689,20 @@
    "set": "Fang Prime Set",
    "slug": "fang_prime_set",
    "category": "weapon",
-   "set_price_ingame": 4,
-   "set_price_online": 4,
-   "parts_sum_ingame": 8,
-   "parts_sum_online": 7,
+   "set_price_ingame": 8,
+   "set_price_online": 8,
+   "parts_sum_ingame": 5,
+   "parts_sum_online": 5,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": 3,
-   "pct_ingame": 100.0,
-   "pct_online": 75.0,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -37.5,
+   "pct_online": -37.5,
    "parts": [
     {
      "slug": "fang_prime_blade",
-     "ingame": 5,
-     "online": 4
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "fang_prime_blueprint",
@@ -1720,15 +1720,15 @@
    "set": "Fragor Prime Set",
    "slug": "fragor_prime_set",
    "category": "weapon",
-   "set_price_ingame": 35,
+   "set_price_ingame": 40,
    "set_price_online": 35,
-   "parts_sum_ingame": 30,
-   "parts_sum_online": 30,
+   "parts_sum_ingame": 40,
+   "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -5,
-   "pct_ingame": -14.3,
-   "pct_online": -14.3,
+   "difference_ingame": 0,
+   "difference_online": 5,
+   "pct_ingame": 0.0,
+   "pct_online": 14.3,
    "parts": [
     {
      "slug": "fragor_prime_blueprint",
@@ -1737,13 +1737,13 @@
     },
     {
      "slug": "fragor_prime_handle",
-     "ingame": 11,
-     "online": 11
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "fragor_prime_head",
-     "ingame": 9,
-     "online": 9
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -1753,18 +1753,18 @@
    "category": "warframe",
    "set_price_ingame": 60,
    "set_price_online": 60,
-   "parts_sum_ingame": 55,
-   "parts_sum_online": 54,
+   "parts_sum_ingame": 53,
+   "parts_sum_online": 52,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -6,
-   "pct_ingame": -8.3,
-   "pct_online": -10.0,
+   "difference_ingame": -7,
+   "difference_online": -8,
+   "pct_ingame": -11.7,
+   "pct_online": -13.3,
    "parts": [
     {
      "slug": "frost_prime_blueprint",
-     "ingame": 29,
-     "online": 29
+     "ingame": 25,
+     "online": 24
     },
     {
      "slug": "frost_prime_chassis_blueprint",
@@ -1773,13 +1773,13 @@
     },
     {
      "slug": "frost_prime_neuroptics_blueprint",
-     "ingame": 10,
+     "ingame": 9,
      "online": 9
     },
     {
      "slug": "frost_prime_systems_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 9,
+     "online": 9
     }
    ]
   },
@@ -1787,20 +1787,20 @@
    "set": "Fulmin Prime Set",
    "slug": "fulmin_prime_set",
    "category": "weapon",
-   "set_price_ingame": 40,
-   "set_price_online": 35,
-   "parts_sum_ingame": 38,
-   "parts_sum_online": 38,
+   "set_price_ingame": 39,
+   "set_price_online": 39,
+   "parts_sum_ingame": 37,
+   "parts_sum_online": 36,
    "missing_parts": 0,
    "difference_ingame": -2,
-   "difference_online": 3,
-   "pct_ingame": -5.0,
-   "pct_online": 8.6,
+   "difference_online": -3,
+   "pct_ingame": -5.1,
+   "pct_online": -7.7,
    "parts": [
     {
      "slug": "fulmin_prime_barrel",
      "ingame": 5,
-     "online": 5
+     "online": 4
     },
     {
      "slug": "fulmin_prime_blueprint",
@@ -1809,8 +1809,8 @@
     },
     {
      "slug": "fulmin_prime_receiver",
-     "ingame": 24,
-     "online": 24
+     "ingame": 23,
+     "online": 23
     },
     {
      "slug": "fulmin_prime_stock",
@@ -1823,25 +1823,25 @@
    "set": "Galatine Prime Set",
    "slug": "galatine_prime_set",
    "category": "weapon",
-   "set_price_ingame": 60,
+   "set_price_ingame": 55,
    "set_price_online": 55,
-   "parts_sum_ingame": 45,
-   "parts_sum_online": 45,
+   "parts_sum_ingame": 51,
+   "parts_sum_online": 51,
    "missing_parts": 0,
-   "difference_ingame": -15,
-   "difference_online": -10,
-   "pct_ingame": -25.0,
-   "pct_online": -18.2,
+   "difference_ingame": -4,
+   "difference_online": -4,
+   "pct_ingame": -7.3,
+   "pct_online": -7.3,
    "parts": [
     {
      "slug": "galatine_prime_blade",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "galatine_prime_blueprint",
-     "ingame": 35,
-     "online": 35
+     "ingame": 40,
+     "online": 40
     },
     {
      "slug": "galatine_prime_handle",
@@ -1854,15 +1854,15 @@
    "set": "Gara Prime Set",
    "slug": "gara_prime_set",
    "category": "warframe",
-   "set_price_ingame": 60,
-   "set_price_online": 60,
-   "parts_sum_ingame": 54,
-   "parts_sum_online": 53,
+   "set_price_ingame": 59,
+   "set_price_online": 50,
+   "parts_sum_ingame": 49,
+   "parts_sum_online": 49,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -7,
-   "pct_ingame": -10.0,
-   "pct_online": -11.7,
+   "difference_ingame": -10,
+   "difference_online": -1,
+   "pct_ingame": -16.9,
+   "pct_online": -2.0,
    "parts": [
     {
      "slug": "gara_prime_blueprint",
@@ -1871,13 +1871,13 @@
     },
     {
      "slug": "gara_prime_chassis_blueprint",
-     "ingame": 13,
-     "online": 12
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "gara_prime_neuroptics_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "gara_prime_systems_blueprint",
@@ -1890,35 +1890,35 @@
    "set": "Garuda Prime Set",
    "slug": "garuda_prime_set",
    "category": "warframe",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 55,
-   "parts_sum_online": 55,
+   "set_price_ingame": 70,
+   "set_price_online": 70,
+   "parts_sum_ingame": 57,
+   "parts_sum_online": 57,
    "missing_parts": 0,
-   "difference_ingame": -10,
-   "difference_online": -10,
-   "pct_ingame": -15.4,
-   "pct_online": -15.4,
+   "difference_ingame": -13,
+   "difference_online": -13,
+   "pct_ingame": -18.6,
+   "pct_online": -18.6,
    "parts": [
     {
      "slug": "garuda_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 1,
+     "online": 1
     },
     {
      "slug": "garuda_prime_chassis_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "garuda_prime_neuroptics_blueprint",
-     "ingame": 22,
-     "online": 22
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "garuda_prime_systems_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 29,
+     "online": 29
     }
    ]
   },
@@ -1926,20 +1926,20 @@
    "set": "Gauss Prime Set",
    "slug": "gauss_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 39,
-   "parts_sum_online": 39,
+   "set_price_ingame": 48,
+   "set_price_online": 48,
+   "parts_sum_ingame": 47,
+   "parts_sum_online": 47,
    "missing_parts": 0,
-   "difference_ingame": -11,
-   "difference_online": -11,
-   "pct_ingame": -22.0,
-   "pct_online": -22.0,
+   "difference_ingame": -1,
+   "difference_online": -1,
+   "pct_ingame": -2.1,
+   "pct_online": -2.1,
    "parts": [
     {
      "slug": "gauss_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "gauss_prime_chassis_blueprint",
@@ -1953,8 +1953,8 @@
     },
     {
      "slug": "gauss_prime_systems_blueprint",
-     "ingame": 23,
-     "online": 23
+     "ingame": 30,
+     "online": 30
     }
    ]
   },
@@ -1962,15 +1962,15 @@
    "set": "Glaive Prime Set",
    "slug": "glaive_prime_set",
    "category": "weapon",
-   "set_price_ingame": 40,
-   "set_price_online": 40,
+   "set_price_ingame": 45,
+   "set_price_online": 45,
    "parts_sum_ingame": 32,
    "parts_sum_online": 32,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": -8,
-   "pct_ingame": -20.0,
-   "pct_online": -20.0,
+   "difference_ingame": -13,
+   "difference_online": -13,
+   "pct_ingame": -28.9,
+   "pct_online": -28.9,
    "parts": [
     {
      "slug": "glaive_prime_blade",
@@ -1993,30 +1993,30 @@
    "set": "Gram Prime Set",
    "slug": "gram_prime_set",
    "category": "weapon",
-   "set_price_ingame": 36,
-   "set_price_online": 36,
-   "parts_sum_ingame": 36,
-   "parts_sum_online": 36,
+   "set_price_ingame": 30,
+   "set_price_online": 30,
+   "parts_sum_ingame": 34,
+   "parts_sum_online": 29,
    "missing_parts": 0,
-   "difference_ingame": 0,
-   "difference_online": 0,
-   "pct_ingame": 0.0,
-   "pct_online": 0.0,
+   "difference_ingame": 4,
+   "difference_online": -1,
+   "pct_ingame": 13.3,
+   "pct_online": -3.3,
    "parts": [
     {
      "slug": "gram_prime_blade",
      "ingame": 5,
-     "online": 5
+     "online": 3
     },
     {
      "slug": "gram_prime_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 10,
+     "online": 7
     },
     {
      "slug": "gram_prime_handle",
-     "ingame": 25,
-     "online": 25
+     "ingame": 19,
+     "online": 19
     }
    ]
   },
@@ -2024,25 +2024,25 @@
    "set": "Grendel Prime Set",
    "slug": "grendel_prime_set",
    "category": "warframe",
-   "set_price_ingame": 60,
-   "set_price_online": 52,
-   "parts_sum_ingame": 48,
-   "parts_sum_online": 43,
+   "set_price_ingame": 59,
+   "set_price_online": 59,
+   "parts_sum_ingame": 54,
+   "parts_sum_online": 52,
    "missing_parts": 0,
-   "difference_ingame": -12,
-   "difference_online": -9,
-   "pct_ingame": -20.0,
-   "pct_online": -17.3,
+   "difference_ingame": -5,
+   "difference_online": -7,
+   "pct_ingame": -8.5,
+   "pct_online": -11.9,
    "parts": [
     {
      "slug": "grendel_prime_blueprint",
      "ingame": 14,
-     "online": 9
+     "online": 12
     },
     {
      "slug": "grendel_prime_chassis_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "grendel_prime_neuroptics_blueprint",
@@ -2051,8 +2051,8 @@
     },
     {
      "slug": "grendel_prime_systems_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 30,
+     "online": 30
     }
    ]
   },
@@ -2061,29 +2061,29 @@
    "slug": "guandao_prime_set",
    "category": "weapon",
    "set_price_ingame": 60,
-   "set_price_online": 60,
-   "parts_sum_ingame": 31,
-   "parts_sum_online": 30,
+   "set_price_online": 55,
+   "parts_sum_ingame": 45,
+   "parts_sum_online": 37,
    "missing_parts": 0,
-   "difference_ingame": -29,
-   "difference_online": -30,
-   "pct_ingame": -48.3,
-   "pct_online": -50.0,
+   "difference_ingame": -15,
+   "difference_online": -18,
+   "pct_ingame": -25.0,
+   "pct_online": -32.7,
    "parts": [
     {
      "slug": "guandao_prime_blade",
-     "ingame": 7,
-     "online": 7
+     "ingame": 10,
+     "online": 9
     },
     {
      "slug": "guandao_prime_blueprint",
-     "ingame": 4,
-     "online": 3
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "guandao_prime_handle",
-     "ingame": 20,
-     "online": 20
+     "ingame": 30,
+     "online": 23
     }
    ]
   },
@@ -2091,25 +2091,25 @@
    "set": "Gunsen Prime Set",
    "slug": "gunsen_prime_set",
    "category": "weapon",
-   "set_price_ingame": 55,
-   "set_price_online": 55,
-   "parts_sum_ingame": 27,
-   "parts_sum_online": 25,
+   "set_price_ingame": 60,
+   "set_price_online": 60,
+   "parts_sum_ingame": 28,
+   "parts_sum_online": 28,
    "missing_parts": 0,
-   "difference_ingame": -28,
-   "difference_online": -30,
-   "pct_ingame": -50.9,
-   "pct_online": -54.5,
+   "difference_ingame": -32,
+   "difference_online": -32,
+   "pct_ingame": -53.3,
+   "pct_online": -53.3,
    "parts": [
     {
      "slug": "gunsen_prime_blade",
-     "ingame": 20,
-     "online": 18
+     "ingame": 19,
+     "online": 19
     },
     {
      "slug": "gunsen_prime_blueprint",
-     "ingame": 2,
-     "online": 2
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "gunsen_prime_handle",
@@ -2122,35 +2122,35 @@
    "set": "Gyre Prime Set",
    "slug": "gyre_prime_set",
    "category": "warframe",
-   "set_price_ingame": 20,
+   "set_price_ingame": 19,
    "set_price_online": 18,
-   "parts_sum_ingame": 16,
-   "parts_sum_online": 15,
+   "parts_sum_ingame": 17,
+   "parts_sum_online": 14,
    "missing_parts": 0,
-   "difference_ingame": -4,
-   "difference_online": -3,
-   "pct_ingame": -20.0,
-   "pct_online": -16.7,
+   "difference_ingame": -2,
+   "difference_online": -4,
+   "pct_ingame": -10.5,
+   "pct_online": -22.2,
    "parts": [
     {
      "slug": "gyre_prime_blueprint",
      "ingame": 5,
-     "online": 5
+     "online": 3
     },
     {
      "slug": "gyre_prime_chassis_blueprint",
-     "ingame": 3,
+     "ingame": 2,
      "online": 2
     },
     {
      "slug": "gyre_prime_neuroptics_blueprint",
-     "ingame": 7,
+     "ingame": 8,
      "online": 7
     },
     {
      "slug": "gyre_prime_systems_blueprint",
-     "ingame": 1,
-     "online": 1
+     "ingame": 2,
+     "online": 2
     }
    ]
   },
@@ -2160,13 +2160,13 @@
    "category": "warframe",
    "set_price_ingame": 55,
    "set_price_online": 55,
-   "parts_sum_ingame": 49,
-   "parts_sum_online": 48,
+   "parts_sum_ingame": 61,
+   "parts_sum_online": 57,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -7,
-   "pct_ingame": -10.9,
-   "pct_online": -12.7,
+   "difference_ingame": 6,
+   "difference_online": 2,
+   "pct_ingame": 10.9,
+   "pct_online": 3.6,
    "parts": [
     {
      "slug": "harrow_prime_blueprint",
@@ -2175,18 +2175,18 @@
     },
     {
      "slug": "harrow_prime_chassis_blueprint",
-     "ingame": 10,
+     "ingame": 13,
      "online": 9
     },
     {
      "slug": "harrow_prime_neuroptics_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "harrow_prime_systems_blueprint",
-     "ingame": 29,
-     "online": 29
+     "ingame": 34,
+     "online": 34
     }
    ]
   },
@@ -2195,34 +2195,34 @@
    "slug": "helios_prime_set",
    "category": "companion",
    "set_price_ingame": 49,
-   "set_price_online": 49,
-   "parts_sum_ingame": 60,
-   "parts_sum_online": 60,
+   "set_price_online": 48,
+   "parts_sum_ingame": 53,
+   "parts_sum_online": 51,
    "missing_parts": 0,
-   "difference_ingame": 11,
-   "difference_online": 11,
-   "pct_ingame": 22.4,
-   "pct_online": 22.4,
+   "difference_ingame": 4,
+   "difference_online": 3,
+   "pct_ingame": 8.2,
+   "pct_online": 6.2,
    "parts": [
     {
      "slug": "helios_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "helios_prime_carapace",
      "ingame": 5,
-     "online": 5
+     "online": 4
     },
     {
      "slug": "helios_prime_cerebrum",
-     "ingame": 40,
-     "online": 40
+     "ingame": 32,
+     "online": 32
     },
     {
      "slug": "helios_prime_systems",
      "ingame": 10,
-     "online": 10
+     "online": 9
     }
    ]
   },
@@ -2230,15 +2230,15 @@
    "set": "Hikou Prime Set",
    "slug": "hikou_prime_set",
    "category": "weapon",
-   "set_price_ingame": 34,
-   "set_price_online": 34,
-   "parts_sum_ingame": 18,
-   "parts_sum_online": 18,
+   "set_price_ingame": 35,
+   "set_price_online": 35,
+   "parts_sum_ingame": 20,
+   "parts_sum_online": 20,
    "missing_parts": 0,
-   "difference_ingame": -16,
-   "difference_online": -16,
-   "pct_ingame": -47.1,
-   "pct_online": -47.1,
+   "difference_ingame": -15,
+   "difference_online": -15,
+   "pct_ingame": -42.9,
+   "pct_online": -42.9,
    "parts": [
     {
      "slug": "hikou_prime_blueprint",
@@ -2247,8 +2247,8 @@
     },
     {
      "slug": "hikou_prime_pouch",
-     "ingame": 7,
-     "online": 7
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "hikou_prime_stars",
@@ -2263,33 +2263,33 @@
    "category": "warframe",
    "set_price_ingame": 60,
    "set_price_online": 60,
-   "parts_sum_ingame": 52,
-   "parts_sum_online": 52,
+   "parts_sum_ingame": 54,
+   "parts_sum_online": 51,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": -8,
-   "pct_ingame": -13.3,
-   "pct_online": -13.3,
+   "difference_ingame": -6,
+   "difference_online": -9,
+   "pct_ingame": -10.0,
+   "pct_online": -15.0,
    "parts": [
     {
      "slug": "hildryn_prime_blueprint",
      "ingame": 35,
-     "online": 35
+     "online": 33
     },
     {
      "slug": "hildryn_prime_chassis_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 10,
+     "online": 9
     },
     {
      "slug": "hildryn_prime_neuroptics_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "hildryn_prime_systems_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 3,
+     "online": 3
     }
    ]
   },
@@ -2297,15 +2297,15 @@
    "set": "Hydroid Prime Set",
    "slug": "hydroid_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 39,
-   "parts_sum_online": 37,
+   "set_price_ingame": 57,
+   "set_price_online": 57,
+   "parts_sum_ingame": 41,
+   "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": -11,
-   "difference_online": -13,
-   "pct_ingame": -22.0,
-   "pct_online": -26.0,
+   "difference_ingame": -16,
+   "difference_online": -17,
+   "pct_ingame": -28.1,
+   "pct_online": -29.8,
    "parts": [
     {
      "slug": "hydroid_prime_blueprint",
@@ -2314,18 +2314,18 @@
     },
     {
      "slug": "hydroid_prime_chassis_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 6
     },
     {
      "slug": "hydroid_prime_neuroptics_blueprint",
      "ingame": 10,
-     "online": 9
+     "online": 10
     },
     {
      "slug": "hydroid_prime_systems_blueprint",
      "ingame": 17,
-     "online": 16
+     "online": 17
     }
    ]
   },
@@ -2333,15 +2333,15 @@
    "set": "Hystrix Prime Set",
    "slug": "hystrix_prime_set",
    "category": "weapon",
-   "set_price_ingame": 34,
+   "set_price_ingame": 30,
    "set_price_online": 30,
-   "parts_sum_ingame": 33,
-   "parts_sum_online": 28,
+   "parts_sum_ingame": 26,
+   "parts_sum_online": 26,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -2,
-   "pct_ingame": -2.9,
-   "pct_online": -6.7,
+   "difference_ingame": -4,
+   "difference_online": -4,
+   "pct_ingame": -13.3,
+   "pct_online": -13.3,
    "parts": [
     {
      "slug": "hystrix_prime_barrel",
@@ -2355,8 +2355,8 @@
     },
     {
      "slug": "hystrix_prime_receiver",
-     "ingame": 23,
-     "online": 18
+     "ingame": 16,
+     "online": 16
     }
    ]
   },
@@ -2366,18 +2366,18 @@
    "category": "warframe",
    "set_price_ingame": 65,
    "set_price_online": 65,
-   "parts_sum_ingame": 60,
-   "parts_sum_online": 60,
+   "parts_sum_ingame": 64,
+   "parts_sum_online": 62,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -5,
-   "pct_ingame": -7.7,
-   "pct_online": -7.7,
+   "difference_ingame": -1,
+   "difference_online": -3,
+   "pct_ingame": -1.5,
+   "pct_online": -4.6,
    "parts": [
     {
      "slug": "inaros_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "inaros_prime_chassis_blueprint",
@@ -2386,12 +2386,12 @@
     },
     {
      "slug": "inaros_prime_neuroptics_blueprint",
-     "ingame": 40,
-     "online": 40
+     "ingame": 43,
+     "online": 43
     },
     {
      "slug": "inaros_prime_systems_blueprint",
-     "ingame": 6,
+     "ingame": 8,
      "online": 6
     }
    ]
@@ -2400,30 +2400,30 @@
    "set": "Ivara Prime Set",
    "slug": "ivara_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 37,
-   "parts_sum_online": 37,
+   "set_price_ingame": 49,
+   "set_price_online": 49,
+   "parts_sum_ingame": 40,
+   "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": -13,
-   "difference_online": -13,
-   "pct_ingame": -26.0,
-   "pct_online": -26.0,
+   "difference_ingame": -9,
+   "difference_online": -9,
+   "pct_ingame": -18.4,
+   "pct_online": -18.4,
    "parts": [
     {
      "slug": "ivara_prime_blueprint",
-     "ingame": 7,
-     "online": 7
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "ivara_prime_chassis_blueprint",
-     "ingame": 16,
-     "online": 16
+     "ingame": 18,
+     "online": 18
     },
     {
      "slug": "ivara_prime_neuroptics_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "ivara_prime_systems_blueprint",
@@ -2436,24 +2436,24 @@
    "set": "Karyst Prime Set",
    "slug": "karyst_prime_set",
    "category": "weapon",
-   "set_price_ingame": 39,
-   "set_price_online": 39,
-   "parts_sum_ingame": 46,
-   "parts_sum_online": 45,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
+   "parts_sum_ingame": 37,
+   "parts_sum_online": 37,
    "missing_parts": 0,
-   "difference_ingame": 7,
-   "difference_online": 6,
-   "pct_ingame": 17.9,
-   "pct_online": 15.4,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -7.5,
+   "pct_online": -7.5,
    "parts": [
     {
      "slug": "karyst_prime_blade",
-     "ingame": 35,
-     "online": 35
+     "ingame": 27,
+     "online": 27
     },
     {
      "slug": "karyst_prime_blueprint",
-     "ingame": 6,
+     "ingame": 5,
      "online": 5
     },
     {
@@ -2469,23 +2469,23 @@
    "category": "companion",
    "set_price_ingame": 30,
    "set_price_online": 30,
-   "parts_sum_ingame": 33,
-   "parts_sum_online": 33,
+   "parts_sum_ingame": 31,
+   "parts_sum_online": 31,
    "missing_parts": 0,
-   "difference_ingame": 3,
-   "difference_online": 3,
-   "pct_ingame": 10.0,
-   "pct_online": 10.0,
+   "difference_ingame": 1,
+   "difference_online": 1,
+   "pct_ingame": 3.3,
+   "pct_online": 3.3,
    "parts": [
     {
      "slug": "kavasa_prime_band",
-     "ingame": 8,
-     "online": 8
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "kavasa_prime_buckle",
-     "ingame": 19,
-     "online": 19
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "kavasa_prime_kubrow_collar_blueprint",
@@ -2498,30 +2498,30 @@
    "set": "Kestrel Prime Set",
    "slug": "kestrel_prime_set",
    "category": "weapon",
-   "set_price_ingame": 17,
-   "set_price_online": 17,
-   "parts_sum_ingame": 14,
+   "set_price_ingame": 15,
+   "set_price_online": 15,
+   "parts_sum_ingame": 13,
    "parts_sum_online": 12,
    "missing_parts": 0,
-   "difference_ingame": -3,
-   "difference_online": -5,
-   "pct_ingame": -17.6,
-   "pct_online": -29.4,
+   "difference_ingame": -2,
+   "difference_online": -3,
+   "pct_ingame": -13.3,
+   "pct_online": -20.0,
    "parts": [
     {
      "slug": "kestrel_prime_blade",
      "ingame": 4,
-     "online": 2
+     "online": 3
     },
     {
      "slug": "kestrel_prime_blueprint",
-     "ingame": 2,
-     "online": 2
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "kestrel_prime_grip",
-     "ingame": 8,
-     "online": 8
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -2529,35 +2529,35 @@
    "set": "Khora Prime Set",
    "slug": "khora_prime_set",
    "category": "warframe",
-   "set_price_ingame": 73,
-   "set_price_online": 70,
-   "parts_sum_ingame": 67,
-   "parts_sum_online": 58,
+   "set_price_ingame": 70,
+   "set_price_online": 60,
+   "parts_sum_ingame": 66,
+   "parts_sum_online": 62,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -12,
-   "pct_ingame": -8.2,
-   "pct_online": -17.1,
+   "difference_ingame": -4,
+   "difference_online": 2,
+   "pct_ingame": -5.7,
+   "pct_online": 3.3,
    "parts": [
     {
      "slug": "khora_prime_blueprint",
-     "ingame": 30,
-     "online": 30
+     "ingame": 28,
+     "online": 24
     },
     {
      "slug": "khora_prime_chassis_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "khora_prime_neuroptics_blueprint",
-     "ingame": 29,
-     "online": 20
+     "ingame": 28,
+     "online": 28
     },
     {
      "slug": "khora_prime_systems_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     }
    ]
   },
@@ -2565,19 +2565,19 @@
    "set": "Knell Prime Set",
    "slug": "knell_prime_set",
    "category": "weapon",
-   "set_price_ingame": 40,
-   "set_price_online": 40,
-   "parts_sum_ingame": 35,
-   "parts_sum_online": 35,
+   "set_price_ingame": 39,
+   "set_price_online": 39,
+   "parts_sum_ingame": 41,
+   "parts_sum_online": 36,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -5,
-   "pct_ingame": -12.5,
-   "pct_online": -12.5,
+   "difference_ingame": 2,
+   "difference_online": -3,
+   "pct_ingame": 5.1,
+   "pct_online": -7.7,
    "parts": [
     {
      "slug": "knell_prime_barrel",
-     "ingame": 27,
+     "ingame": 32,
      "online": 27
     },
     {
@@ -2587,8 +2587,8 @@
     },
     {
      "slug": "knell_prime_receiver",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     }
    ]
   },
@@ -2596,30 +2596,30 @@
    "set": "Kogake Prime Set",
    "slug": "kogake_prime_set",
    "category": "weapon",
-   "set_price_ingame": 50,
-   "set_price_online": 47,
-   "parts_sum_ingame": 29,
-   "parts_sum_online": 28,
+   "set_price_ingame": 49,
+   "set_price_online": 49,
+   "parts_sum_ingame": 30,
+   "parts_sum_online": 30,
    "missing_parts": 0,
-   "difference_ingame": -21,
+   "difference_ingame": -19,
    "difference_online": -19,
-   "pct_ingame": -42.0,
-   "pct_online": -40.4,
+   "pct_ingame": -38.8,
+   "pct_online": -38.8,
    "parts": [
     {
      "slug": "kogake_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "kogake_prime_boot",
-     "ingame": 6,
-     "online": 5
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "kogake_prime_gauntlet",
-     "ingame": 18,
-     "online": 18
+     "ingame": 17,
+     "online": 17
     }
    ]
   },
@@ -2658,30 +2658,30 @@
    "set": "Kronen Prime Set",
    "slug": "kronen_prime_set",
    "category": "weapon",
-   "set_price_ingame": 99,
-   "set_price_online": 99,
-   "parts_sum_ingame": 53,
-   "parts_sum_online": 47,
+   "set_price_ingame": 105,
+   "set_price_online": 105,
+   "parts_sum_ingame": 43,
+   "parts_sum_online": 42,
    "missing_parts": 0,
-   "difference_ingame": -46,
-   "difference_online": -52,
-   "pct_ingame": -46.5,
-   "pct_online": -52.5,
+   "difference_ingame": -62,
+   "difference_online": -63,
+   "pct_ingame": -59.0,
+   "pct_online": -60.0,
    "parts": [
     {
      "slug": "kronen_prime_blade",
-     "ingame": 40,
-     "online": 36
+     "ingame": 30,
+     "online": 30
     },
     {
      "slug": "kronen_prime_blueprint",
-     "ingame": 4,
+     "ingame": 3,
      "online": 2
     },
     {
      "slug": "kronen_prime_handle",
-     "ingame": 9,
-     "online": 9
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -2689,34 +2689,34 @@
    "set": "Kullervo Prime Set",
    "slug": "kullervo_prime_set",
    "category": "warframe",
-   "set_price_ingame": 105,
-   "set_price_online": 95,
-   "parts_sum_ingame": 77,
-   "parts_sum_online": 77,
+   "set_price_ingame": 109,
+   "set_price_online": 105,
+   "parts_sum_ingame": 95,
+   "parts_sum_online": 86,
    "missing_parts": 0,
-   "difference_ingame": -28,
-   "difference_online": -18,
-   "pct_ingame": -26.7,
-   "pct_online": -18.9,
+   "difference_ingame": -14,
+   "difference_online": -19,
+   "pct_ingame": -12.8,
+   "pct_online": -18.1,
    "parts": [
     {
      "slug": "kullervo_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 10,
+     "online": 8
     },
     {
      "slug": "kullervo_prime_chassis_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 15,
+     "online": 15
     },
     {
      "slug": "kullervo_prime_neuroptics_blueprint",
-     "ingame": 54,
-     "online": 54
+     "ingame": 60,
+     "online": 55
     },
     {
      "slug": "kullervo_prime_systems_blueprint",
-     "ingame": 8,
+     "ingame": 10,
      "online": 8
     }
    ]
@@ -2725,20 +2725,20 @@
    "set": "Larkspur Prime Set",
    "slug": "larkspur_prime_set",
    "category": "weapon",
-   "set_price_ingame": 65,
+   "set_price_ingame": 68,
    "set_price_online": 65,
-   "parts_sum_ingame": 52,
-   "parts_sum_online": 52,
+   "parts_sum_ingame": 53,
+   "parts_sum_online": 53,
    "missing_parts": 0,
-   "difference_ingame": -13,
-   "difference_online": -13,
-   "pct_ingame": -20.0,
-   "pct_online": -20.0,
+   "difference_ingame": -15,
+   "difference_online": -12,
+   "pct_ingame": -22.1,
+   "pct_online": -18.5,
    "parts": [
     {
      "slug": "larkspur_prime_barrel",
-     "ingame": 37,
-     "online": 37
+     "ingame": 35,
+     "online": 35
     },
     {
      "slug": "larkspur_prime_blueprint",
@@ -2747,13 +2747,13 @@
     },
     {
      "slug": "larkspur_prime_receiver",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "larkspur_prime_stock",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     }
    ]
   },
@@ -2761,20 +2761,20 @@
    "set": "Latron Prime Set",
    "slug": "latron_prime_set",
    "category": "weapon",
-   "set_price_ingame": 60,
-   "set_price_online": 60,
-   "parts_sum_ingame": 41,
-   "parts_sum_online": 41,
+   "set_price_ingame": 49,
+   "set_price_online": 49,
+   "parts_sum_ingame": 44,
+   "parts_sum_online": 44,
    "missing_parts": 0,
-   "difference_ingame": -19,
-   "difference_online": -19,
-   "pct_ingame": -31.7,
-   "pct_online": -31.7,
+   "difference_ingame": -5,
+   "difference_online": -5,
+   "pct_ingame": -10.2,
+   "pct_online": -10.2,
    "parts": [
     {
      "slug": "latron_prime_barrel",
-     "ingame": 11,
-     "online": 11
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "latron_prime_blueprint",
@@ -2788,8 +2788,8 @@
     },
     {
      "slug": "latron_prime_stock",
-     "ingame": 10,
-     "online": 10
+     "ingame": 11,
+     "online": 11
     }
    ]
   },
@@ -2797,20 +2797,20 @@
    "set": "Lavos Prime Set",
    "slug": "lavos_prime_set",
    "category": "warframe",
-   "set_price_ingame": 20,
-   "set_price_online": 17,
-   "parts_sum_ingame": 14,
-   "parts_sum_online": 13,
+   "set_price_ingame": 19,
+   "set_price_online": 19,
+   "parts_sum_ingame": 15,
+   "parts_sum_online": 15,
    "missing_parts": 0,
-   "difference_ingame": -6,
+   "difference_ingame": -4,
    "difference_online": -4,
-   "pct_ingame": -30.0,
-   "pct_online": -23.5,
+   "pct_ingame": -21.1,
+   "pct_online": -21.1,
    "parts": [
     {
      "slug": "lavos_prime_blueprint",
      "ingame": 3,
-     "online": 2
+     "online": 3
     },
     {
      "slug": "lavos_prime_chassis_blueprint",
@@ -2819,8 +2819,8 @@
     },
     {
      "slug": "lavos_prime_neuroptics_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "lavos_prime_systems_blueprint",
@@ -2833,20 +2833,20 @@
    "set": "Lex Prime Set",
    "slug": "lex_prime_set",
    "category": "weapon",
-   "set_price_ingame": 7,
-   "set_price_online": 7,
-   "parts_sum_ingame": 7,
-   "parts_sum_online": 7,
+   "set_price_ingame": 5,
+   "set_price_online": 5,
+   "parts_sum_ingame": 8,
+   "parts_sum_online": 8,
    "missing_parts": 0,
-   "difference_ingame": 0,
-   "difference_online": 0,
-   "pct_ingame": 0.0,
-   "pct_online": 0.0,
+   "difference_ingame": 3,
+   "difference_online": 3,
+   "pct_ingame": 60.0,
+   "pct_online": 60.0,
    "parts": [
     {
      "slug": "lex_prime_barrel",
-     "ingame": 3,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "lex_prime_blueprint",
@@ -2864,15 +2864,15 @@
    "set": "Limbo Prime Set",
    "slug": "limbo_prime_set",
    "category": "warframe",
-   "set_price_ingame": 94,
-   "set_price_online": 92,
-   "parts_sum_ingame": 74,
-   "parts_sum_online": 74,
+   "set_price_ingame": 90,
+   "set_price_online": 90,
+   "parts_sum_ingame": 76,
+   "parts_sum_online": 76,
    "missing_parts": 0,
-   "difference_ingame": -20,
-   "difference_online": -18,
-   "pct_ingame": -21.3,
-   "pct_online": -19.6,
+   "difference_ingame": -14,
+   "difference_online": -14,
+   "pct_ingame": -15.6,
+   "pct_online": -15.6,
    "parts": [
     {
      "slug": "limbo_prime_blueprint",
@@ -2881,13 +2881,13 @@
     },
     {
      "slug": "limbo_prime_chassis_blueprint",
-     "ingame": 47,
-     "online": 47
+     "ingame": 44,
+     "online": 44
     },
     {
      "slug": "limbo_prime_neuroptics_blueprint",
-     "ingame": 20,
-     "online": 20
+     "ingame": 25,
+     "online": 25
     },
     {
      "slug": "limbo_prime_systems_blueprint",
@@ -2900,15 +2900,15 @@
    "set": "Loki Prime Set",
    "slug": "loki_prime_set",
    "category": "warframe",
-   "set_price_ingame": 80,
-   "set_price_online": 68,
-   "parts_sum_ingame": 54,
-   "parts_sum_online": 53,
+   "set_price_ingame": 69,
+   "set_price_online": 60,
+   "parts_sum_ingame": 51,
+   "parts_sum_online": 51,
    "missing_parts": 0,
-   "difference_ingame": -26,
-   "difference_online": -15,
-   "pct_ingame": -32.5,
-   "pct_online": -22.1,
+   "difference_ingame": -18,
+   "difference_online": -9,
+   "pct_ingame": -26.1,
+   "pct_online": -15.0,
    "parts": [
     {
      "slug": "loki_prime_blueprint",
@@ -2917,18 +2917,18 @@
     },
     {
      "slug": "loki_prime_chassis_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "loki_prime_neuroptics_blueprint",
      "ingame": 11,
-     "online": 10
+     "online": 11
     },
     {
      "slug": "loki_prime_systems_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 24,
+     "online": 24
     }
    ]
   },
@@ -2936,20 +2936,20 @@
    "set": "Mag Prime Set",
    "slug": "mag_prime_set",
    "category": "warframe",
-   "set_price_ingame": 45,
-   "set_price_online": 45,
-   "parts_sum_ingame": 45,
-   "parts_sum_online": 45,
+   "set_price_ingame": 49,
+   "set_price_online": 49,
+   "parts_sum_ingame": 37,
+   "parts_sum_online": 37,
    "missing_parts": 0,
-   "difference_ingame": 0,
-   "difference_online": 0,
-   "pct_ingame": 0.0,
-   "pct_online": 0.0,
+   "difference_ingame": -12,
+   "difference_online": -12,
+   "pct_ingame": -24.5,
+   "pct_online": -24.5,
    "parts": [
     {
      "slug": "mag_prime_blueprint",
-     "ingame": 20,
-     "online": 20
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "mag_prime_chassis_blueprint",
@@ -2958,8 +2958,8 @@
     },
     {
      "slug": "mag_prime_neuroptics_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "mag_prime_systems_blueprint",
@@ -2972,15 +2972,15 @@
    "set": "Magnus Prime Set",
    "slug": "magnus_prime_set",
    "category": "weapon",
-   "set_price_ingame": 40,
-   "set_price_online": 33,
-   "parts_sum_ingame": 30,
-   "parts_sum_online": 28,
+   "set_price_ingame": 28,
+   "set_price_online": 28,
+   "parts_sum_ingame": 33,
+   "parts_sum_online": 33,
    "missing_parts": 0,
-   "difference_ingame": -10,
-   "difference_online": -5,
-   "pct_ingame": -25.0,
-   "pct_online": -15.2,
+   "difference_ingame": 5,
+   "difference_online": 5,
+   "pct_ingame": 17.9,
+   "pct_online": 17.9,
    "parts": [
     {
      "slug": "magnus_prime_barrel",
@@ -2989,13 +2989,13 @@
     },
     {
      "slug": "magnus_prime_blueprint",
-     "ingame": 5,
-     "online": 3
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "magnus_prime_receiver",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -3003,30 +3003,30 @@
    "set": "Masseter Prime Set",
    "slug": "masseter_prime_set",
    "category": "weapon",
-   "set_price_ingame": 15,
-   "set_price_online": 15,
-   "parts_sum_ingame": 19,
-   "parts_sum_online": 19,
+   "set_price_ingame": 18,
+   "set_price_online": 18,
+   "parts_sum_ingame": 26,
+   "parts_sum_online": 26,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": 4,
-   "pct_ingame": 26.7,
-   "pct_online": 26.7,
+   "difference_ingame": 8,
+   "difference_online": 8,
+   "pct_ingame": 44.4,
+   "pct_online": 44.4,
    "parts": [
     {
      "slug": "masseter_prime_blade",
-     "ingame": 15,
-     "online": 15
+     "ingame": 18,
+     "online": 18
     },
     {
      "slug": "masseter_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "masseter_prime_handle",
-     "ingame": 1,
-     "online": 1
+     "ingame": 4,
+     "online": 4
     }
    ]
   },
@@ -3035,14 +3035,14 @@
    "slug": "mesa_prime_set",
    "category": "warframe",
    "set_price_ingame": 40,
-   "set_price_online": 39,
-   "parts_sum_ingame": 33,
+   "set_price_online": 40,
+   "parts_sum_ingame": 34,
    "parts_sum_online": 33,
    "missing_parts": 0,
-   "difference_ingame": -7,
-   "difference_online": -6,
-   "pct_ingame": -17.5,
-   "pct_online": -15.4,
+   "difference_ingame": -6,
+   "difference_online": -7,
+   "pct_ingame": -15.0,
+   "pct_online": -17.5,
    "parts": [
     {
      "slug": "mesa_prime_blueprint",
@@ -3051,7 +3051,7 @@
     },
     {
      "slug": "mesa_prime_chassis_blueprint",
-     "ingame": 4,
+     "ingame": 5,
      "online": 4
     },
     {
@@ -3070,25 +3070,25 @@
    "set": "Mirage Prime Set",
    "slug": "mirage_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 54,
+   "set_price_ingame": 55,
+   "set_price_online": 55,
+   "parts_sum_ingame": 50,
    "parts_sum_online": 50,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": 0,
-   "pct_ingame": 8.0,
-   "pct_online": 0.0,
+   "difference_ingame": -5,
+   "difference_online": -5,
+   "pct_ingame": -9.1,
+   "pct_online": -9.1,
    "parts": [
     {
      "slug": "mirage_prime_blueprint",
-     "ingame": 29,
-     "online": 29
+     "ingame": 27,
+     "online": 27
     },
     {
      "slug": "mirage_prime_chassis_blueprint",
-     "ingame": 10,
-     "online": 6
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "mirage_prime_neuroptics_blueprint",
@@ -3107,19 +3107,19 @@
    "slug": "nagantaka_prime_set",
    "category": "weapon",
    "set_price_ingame": 45,
-   "set_price_online": 45,
-   "parts_sum_ingame": 32,
-   "parts_sum_online": 31,
+   "set_price_online": 30,
+   "parts_sum_ingame": 36,
+   "parts_sum_online": 36,
    "missing_parts": 0,
-   "difference_ingame": -13,
-   "difference_online": -14,
-   "pct_ingame": -28.9,
-   "pct_online": -31.1,
+   "difference_ingame": -9,
+   "difference_online": 6,
+   "pct_ingame": -20.0,
+   "pct_online": 20.0,
    "parts": [
     {
      "slug": "nagantaka_prime_barrel",
-     "ingame": 8,
-     "online": 7
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "nagantaka_prime_blueprint",
@@ -3133,8 +3133,8 @@
     },
     {
      "slug": "nagantaka_prime_stock",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     }
    ]
   },
@@ -3144,28 +3144,28 @@
    "category": "weapon",
    "set_price_ingame": 58,
    "set_price_online": 58,
-   "parts_sum_ingame": 23,
-   "parts_sum_online": 22,
+   "parts_sum_ingame": 32,
+   "parts_sum_online": 27,
    "missing_parts": 0,
-   "difference_ingame": -35,
-   "difference_online": -36,
-   "pct_ingame": -60.3,
-   "pct_online": -62.1,
+   "difference_ingame": -26,
+   "difference_online": -31,
+   "pct_ingame": -44.8,
+   "pct_online": -53.4,
    "parts": [
     {
      "slug": "nami_skyla_prime_blade",
-     "ingame": 9,
-     "online": 9
+     "ingame": 12,
+     "online": 10
     },
     {
      "slug": "nami_skyla_prime_blueprint",
-     "ingame": 7,
-     "online": 6
+     "ingame": 10,
+     "online": 7
     },
     {
      "slug": "nami_skyla_prime_handle",
-     "ingame": 7,
-     "online": 7
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -3173,34 +3173,34 @@
    "set": "Nautilus Prime Set",
    "slug": "nautilus_prime_set",
    "category": "companion",
-   "set_price_ingame": 33,
-   "set_price_online": 33,
-   "parts_sum_ingame": 28,
-   "parts_sum_online": 27,
+   "set_price_ingame": 38,
+   "set_price_online": 38,
+   "parts_sum_ingame": 29,
+   "parts_sum_online": 24,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -6,
-   "pct_ingame": -15.2,
-   "pct_online": -18.2,
+   "difference_ingame": -9,
+   "difference_online": -14,
+   "pct_ingame": -23.7,
+   "pct_online": -36.8,
    "parts": [
     {
      "slug": "nautilus_prime_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 10,
+     "online": 9
     },
     {
      "slug": "nautilus_prime_carapace",
-     "ingame": 5,
-     "online": 5
+     "ingame": 3,
+     "online": 1
     },
     {
      "slug": "nautilus_prime_cerebrum",
-     "ingame": 12,
+     "ingame": 14,
      "online": 12
     },
     {
      "slug": "nautilus_prime_systems",
-     "ingame": 3,
+     "ingame": 2,
      "online": 2
     }
    ]
@@ -3211,33 +3211,33 @@
    "category": "warframe",
    "set_price_ingame": 89,
    "set_price_online": 89,
-   "parts_sum_ingame": 77,
-   "parts_sum_online": 77,
+   "parts_sum_ingame": 80,
+   "parts_sum_online": 80,
    "missing_parts": 0,
-   "difference_ingame": -12,
-   "difference_online": -12,
-   "pct_ingame": -13.5,
-   "pct_online": -13.5,
+   "difference_ingame": -9,
+   "difference_online": -9,
+   "pct_ingame": -10.1,
+   "pct_online": -10.1,
    "parts": [
     {
      "slug": "nekros_prime_blueprint",
-     "ingame": 25,
-     "online": 25
+     "ingame": 23,
+     "online": 23
     },
     {
      "slug": "nekros_prime_chassis_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "nekros_prime_neuroptics_blueprint",
-     "ingame": 15,
-     "online": 15
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "nekros_prime_systems_blueprint",
-     "ingame": 28,
-     "online": 28
+     "ingame": 27,
+     "online": 27
     }
    ]
   },
@@ -3245,29 +3245,29 @@
    "set": "Nezha Prime Set",
    "slug": "nezha_prime_set",
    "category": "warframe",
-   "set_price_ingame": 70,
-   "set_price_online": 70,
-   "parts_sum_ingame": 61,
-   "parts_sum_online": 61,
+   "set_price_ingame": 67,
+   "set_price_online": 67,
+   "parts_sum_ingame": 65,
+   "parts_sum_online": 59,
    "missing_parts": 0,
-   "difference_ingame": -9,
-   "difference_online": -9,
-   "pct_ingame": -12.9,
-   "pct_online": -12.9,
+   "difference_ingame": -2,
+   "difference_online": -8,
+   "pct_ingame": -3.0,
+   "pct_online": -11.9,
    "parts": [
     {
      "slug": "nezha_prime_blueprint",
-     "ingame": 7,
+     "ingame": 8,
      "online": 7
     },
     {
      "slug": "nezha_prime_chassis_blueprint",
-     "ingame": 30,
-     "online": 30
+     "ingame": 28,
+     "online": 28
     },
     {
      "slug": "nezha_prime_neuroptics_blueprint",
-     "ingame": 20,
+     "ingame": 25,
      "online": 20
     },
     {
@@ -3281,35 +3281,35 @@
    "set": "Nidus Prime Set",
    "slug": "nidus_prime_set",
    "category": "warframe",
-   "set_price_ingame": 45,
-   "set_price_online": 45,
-   "parts_sum_ingame": 37,
-   "parts_sum_online": 32,
+   "set_price_ingame": 50,
+   "set_price_online": 50,
+   "parts_sum_ingame": 49,
+   "parts_sum_online": 47,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": -13,
-   "pct_ingame": -17.8,
-   "pct_online": -28.9,
+   "difference_ingame": -1,
+   "difference_online": -3,
+   "pct_ingame": -2.0,
+   "pct_online": -6.0,
    "parts": [
     {
      "slug": "nidus_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "nidus_prime_chassis_blueprint",
-     "ingame": 18,
-     "online": 13
+     "ingame": 20,
+     "online": 19
     },
     {
      "slug": "nidus_prime_neuroptics_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 15,
+     "online": 15
     },
     {
      "slug": "nidus_prime_systems_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 8,
+     "online": 7
     }
    ]
   },
@@ -3317,25 +3317,25 @@
    "set": "Nikana Prime Set",
    "slug": "nikana_prime_set",
    "category": "weapon",
-   "set_price_ingame": 30,
-   "set_price_online": 30,
-   "parts_sum_ingame": 36,
-   "parts_sum_online": 36,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
+   "parts_sum_ingame": 39,
+   "parts_sum_online": 39,
    "missing_parts": 0,
-   "difference_ingame": 6,
-   "difference_online": 6,
-   "pct_ingame": 20.0,
-   "pct_online": 20.0,
+   "difference_ingame": -1,
+   "difference_online": -1,
+   "pct_ingame": -2.5,
+   "pct_online": -2.5,
    "parts": [
     {
      "slug": "nikana_prime_blade",
-     "ingame": 7,
-     "online": 7
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "nikana_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "nikana_prime_hilt",
@@ -3348,30 +3348,30 @@
    "set": "Ninkondi Prime Set",
    "slug": "ninkondi_prime_set",
    "category": "weapon",
-   "set_price_ingame": 60,
-   "set_price_online": 60,
+   "set_price_ingame": 64,
+   "set_price_online": 63,
    "parts_sum_ingame": 37,
    "parts_sum_online": 37,
    "missing_parts": 0,
-   "difference_ingame": -23,
-   "difference_online": -23,
-   "pct_ingame": -38.3,
-   "pct_online": -38.3,
+   "difference_ingame": -27,
+   "difference_online": -26,
+   "pct_ingame": -42.2,
+   "pct_online": -41.3,
    "parts": [
     {
      "slug": "ninkondi_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "ninkondi_prime_chain",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "ninkondi_prime_handle",
-     "ingame": 27,
-     "online": 27
+     "ingame": 26,
+     "online": 26
     }
    ]
   },
@@ -3379,25 +3379,25 @@
    "set": "Nova Prime Set",
    "slug": "nova_prime_set",
    "category": "warframe",
-   "set_price_ingame": 48,
-   "set_price_online": 42,
-   "parts_sum_ingame": 54,
-   "parts_sum_online": 54,
+   "set_price_ingame": 44,
+   "set_price_online": 44,
+   "parts_sum_ingame": 39,
+   "parts_sum_online": 39,
    "missing_parts": 0,
-   "difference_ingame": 6,
-   "difference_online": 12,
-   "pct_ingame": 12.5,
-   "pct_online": 28.6,
+   "difference_ingame": -5,
+   "difference_online": -5,
+   "pct_ingame": -11.4,
+   "pct_online": -11.4,
    "parts": [
     {
      "slug": "nova_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "nova_prime_chassis_blueprint",
-     "ingame": 30,
-     "online": 30
+     "ingame": 14,
+     "online": 14
     },
     {
      "slug": "nova_prime_neuroptics_blueprint",
@@ -3406,8 +3406,8 @@
     },
     {
      "slug": "nova_prime_systems_blueprint",
-     "ingame": 7,
-     "online": 7
+     "ingame": 9,
+     "online": 9
     }
    ]
   },
@@ -3415,35 +3415,35 @@
    "set": "Nyx Prime Set",
    "slug": "nyx_prime_set",
    "category": "warframe",
-   "set_price_ingame": 38,
-   "set_price_online": 38,
-   "parts_sum_ingame": 30,
-   "parts_sum_online": 30,
+   "set_price_ingame": 33,
+   "set_price_online": 33,
+   "parts_sum_ingame": 37,
+   "parts_sum_online": 33,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": -8,
-   "pct_ingame": -21.1,
-   "pct_online": -21.1,
+   "difference_ingame": 4,
+   "difference_online": 0,
+   "pct_ingame": 12.1,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "nyx_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "nyx_prime_chassis_blueprint",
      "ingame": 7,
-     "online": 7
+     "online": 5
     },
     {
      "slug": "nyx_prime_neuroptics_blueprint",
-     "ingame": 13,
-     "online": 13
+     "ingame": 18,
+     "online": 16
     },
     {
      "slug": "nyx_prime_systems_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -3451,25 +3451,25 @@
    "set": "Oberon Prime Set",
    "slug": "oberon_prime_set",
    "category": "warframe",
-   "set_price_ingame": 86,
-   "set_price_online": 85,
+   "set_price_ingame": 80,
+   "set_price_online": 80,
    "parts_sum_ingame": 63,
-   "parts_sum_online": 61,
+   "parts_sum_online": 63,
    "missing_parts": 0,
-   "difference_ingame": -23,
-   "difference_online": -24,
-   "pct_ingame": -26.7,
-   "pct_online": -28.2,
+   "difference_ingame": -17,
+   "difference_online": -17,
+   "pct_ingame": -21.2,
+   "pct_online": -21.2,
    "parts": [
     {
      "slug": "oberon_prime_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "oberon_prime_chassis_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 12,
+     "online": 12
     },
     {
      "slug": "oberon_prime_neuroptics_blueprint",
@@ -3478,7 +3478,7 @@
     },
     {
      "slug": "oberon_prime_systems_blueprint",
-     "ingame": 16,
+     "ingame": 14,
      "online": 14
     }
    ]
@@ -3487,20 +3487,20 @@
    "set": "Octavia Prime Set",
    "slug": "octavia_prime_set",
    "category": "warframe",
-   "set_price_ingame": 74,
-   "set_price_online": 65,
-   "parts_sum_ingame": 66,
-   "parts_sum_online": 65,
+   "set_price_ingame": 75,
+   "set_price_online": 74,
+   "parts_sum_ingame": 68,
+   "parts_sum_online": 66,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": 0,
-   "pct_ingame": -10.8,
-   "pct_online": 0.0,
+   "difference_ingame": -7,
+   "difference_online": -8,
+   "pct_ingame": -9.3,
+   "pct_online": -10.8,
    "parts": [
     {
      "slug": "octavia_prime_blueprint",
      "ingame": 44,
-     "online": 43
+     "online": 44
     },
     {
      "slug": "octavia_prime_chassis_blueprint",
@@ -3509,7 +3509,7 @@
     },
     {
      "slug": "octavia_prime_neuroptics_blueprint",
-     "ingame": 5,
+     "ingame": 7,
      "online": 5
     },
     {
@@ -3525,18 +3525,18 @@
    "category": "companion",
    "set_price_ingame": 30,
    "set_price_online": 30,
-   "parts_sum_ingame": 30,
-   "parts_sum_online": 29,
+   "parts_sum_ingame": 24,
+   "parts_sum_online": 24,
    "missing_parts": 0,
-   "difference_ingame": 0,
-   "difference_online": -1,
-   "pct_ingame": 0.0,
-   "pct_online": -3.3,
+   "difference_ingame": -6,
+   "difference_online": -6,
+   "pct_ingame": -20.0,
+   "pct_online": -20.0,
    "parts": [
     {
      "slug": "odonata_prime_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "odonata_prime_harness_blueprint",
@@ -3545,13 +3545,13 @@
     },
     {
      "slug": "odonata_prime_systems_blueprint",
-     "ingame": 6,
+     "ingame": 5,
      "online": 5
     },
     {
      "slug": "odonata_prime_wings_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     }
    ]
   },
@@ -3560,24 +3560,24 @@
    "slug": "okina_prime_set",
    "category": "weapon",
    "set_price_ingame": 40,
-   "set_price_online": 39,
-   "parts_sum_ingame": 21,
-   "parts_sum_online": 20,
+   "set_price_online": 40,
+   "parts_sum_ingame": 23,
+   "parts_sum_online": 23,
    "missing_parts": 0,
-   "difference_ingame": -19,
-   "difference_online": -19,
-   "pct_ingame": -47.5,
-   "pct_online": -48.7,
+   "difference_ingame": -17,
+   "difference_online": -17,
+   "pct_ingame": -42.5,
+   "pct_online": -42.5,
    "parts": [
     {
      "slug": "okina_prime_blade",
-     "ingame": 6,
+     "ingame": 5,
      "online": 5
     },
     {
      "slug": "okina_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "okina_prime_handle",
@@ -3590,30 +3590,30 @@
    "set": "Orthos Prime Set",
    "slug": "orthos_prime_set",
    "category": "weapon",
-   "set_price_ingame": 8,
-   "set_price_online": 8,
+   "set_price_ingame": 10,
+   "set_price_online": 10,
    "parts_sum_ingame": 7,
-   "parts_sum_online": 6,
+   "parts_sum_online": 7,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -2,
-   "pct_ingame": -12.5,
-   "pct_online": -25.0,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -30.0,
+   "pct_online": -30.0,
    "parts": [
     {
      "slug": "orthos_prime_blade",
-     "ingame": 4,
+     "ingame": 3,
      "online": 3
     },
     {
      "slug": "orthos_prime_blueprint",
-     "ingame": 1,
-     "online": 1
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "orthos_prime_handle",
-     "ingame": 2,
-     "online": 2
+     "ingame": 1,
+     "online": 1
     }
    ]
   },
@@ -3621,20 +3621,20 @@
    "set": "Pandero Prime Set",
    "slug": "pandero_prime_set",
    "category": "weapon",
-   "set_price_ingame": 39,
-   "set_price_online": 39,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
    "parts_sum_ingame": 40,
    "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": 1,
-   "difference_online": 1,
-   "pct_ingame": 2.6,
-   "pct_online": 2.6,
+   "difference_ingame": 0,
+   "difference_online": 0,
+   "pct_ingame": 0.0,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "pandero_prime_barrel",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "pandero_prime_blueprint",
@@ -3643,8 +3643,8 @@
     },
     {
      "slug": "pandero_prime_receiver",
-     "ingame": 30,
-     "online": 30
+     "ingame": 29,
+     "online": 29
     }
    ]
   },
@@ -3652,30 +3652,30 @@
    "set": "Pangolin Prime Set",
    "slug": "pangolin_prime_set",
    "category": "weapon",
-   "set_price_ingame": 30,
-   "set_price_online": 30,
-   "parts_sum_ingame": 24,
-   "parts_sum_online": 23,
+   "set_price_ingame": 29,
+   "set_price_online": 29,
+   "parts_sum_ingame": 33,
+   "parts_sum_online": 31,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -7,
-   "pct_ingame": -20.0,
-   "pct_online": -23.3,
+   "difference_ingame": 4,
+   "difference_online": 2,
+   "pct_ingame": 13.8,
+   "pct_online": 6.9,
    "parts": [
     {
      "slug": "pangolin_prime_blade",
-     "ingame": 7,
-     "online": 7
-    },
-    {
-     "slug": "pangolin_prime_blueprint",
-     "ingame": 11,
+     "ingame": 10,
      "online": 10
     },
     {
+     "slug": "pangolin_prime_blueprint",
+     "ingame": 15,
+     "online": 14
+    },
+    {
      "slug": "pangolin_prime_handle",
-     "ingame": 6,
-     "online": 6
+     "ingame": 8,
+     "online": 7
     }
    ]
   },
@@ -3683,24 +3683,24 @@
    "set": "Panthera Prime Set",
    "slug": "panthera_prime_set",
    "category": "weapon",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 59,
-   "parts_sum_online": 58,
+   "set_price_ingame": 55,
+   "set_price_online": 55,
+   "parts_sum_ingame": 61,
+   "parts_sum_online": 60,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -7,
-   "pct_ingame": -9.2,
-   "pct_online": -10.8,
+   "difference_ingame": 6,
+   "difference_online": 5,
+   "pct_ingame": 10.9,
+   "pct_online": 9.1,
    "parts": [
     {
      "slug": "panthera_prime_barrel",
-     "ingame": 24,
-     "online": 24
+     "ingame": 28,
+     "online": 28
     },
     {
      "slug": "panthera_prime_blueprint",
-     "ingame": 6,
+     "ingame": 5,
      "online": 5
     },
     {
@@ -3710,8 +3710,8 @@
     },
     {
      "slug": "panthera_prime_stock",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 8
     }
    ]
   },
@@ -3719,15 +3719,15 @@
    "set": "Paris Prime Set",
    "slug": "paris_prime_set",
    "category": "weapon",
-   "set_price_ingame": 7,
-   "set_price_online": 7,
-   "parts_sum_ingame": 10,
+   "set_price_ingame": 5,
+   "set_price_online": 5,
+   "parts_sum_ingame": 11,
    "parts_sum_online": 10,
    "missing_parts": 0,
-   "difference_ingame": 3,
-   "difference_online": 3,
-   "pct_ingame": 42.9,
-   "pct_online": 42.9,
+   "difference_ingame": 6,
+   "difference_online": 5,
+   "pct_ingame": 120.0,
+   "pct_online": 100.0,
    "parts": [
     {
      "slug": "paris_prime_blueprint",
@@ -3736,8 +3736,8 @@
     },
     {
      "slug": "paris_prime_grip",
-     "ingame": 2,
-     "online": 2
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "paris_prime_lower_limb",
@@ -3746,12 +3746,12 @@
     },
     {
      "slug": "paris_prime_string",
-     "ingame": 2,
-     "online": 2
+     "ingame": 1,
+     "online": 1
     },
     {
      "slug": "paris_prime_upper_limb",
-     "ingame": 2,
+     "ingame": 3,
      "online": 2
     }
    ]
@@ -3760,20 +3760,20 @@
    "set": "Perigale Prime Set",
    "slug": "perigale_prime_set",
    "category": "weapon",
-   "set_price_ingame": 25,
-   "set_price_online": 20,
+   "set_price_ingame": 22,
+   "set_price_online": 21,
    "parts_sum_ingame": 23,
-   "parts_sum_online": 16,
+   "parts_sum_online": 19,
    "missing_parts": 0,
-   "difference_ingame": -2,
-   "difference_online": -4,
-   "pct_ingame": -8.0,
-   "pct_online": -20.0,
+   "difference_ingame": 1,
+   "difference_online": -2,
+   "pct_ingame": 4.5,
+   "pct_online": -9.5,
    "parts": [
     {
      "slug": "perigale_prime_barrel",
      "ingame": 14,
-     "online": 9
+     "online": 10
     },
     {
      "slug": "perigale_prime_blueprint",
@@ -3782,13 +3782,13 @@
     },
     {
      "slug": "perigale_prime_receiver",
-     "ingame": 4,
-     "online": 2
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "perigale_prime_stock",
-     "ingame": 3,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     }
    ]
   },
@@ -3796,20 +3796,20 @@
    "set": "Phantasma Prime Set",
    "slug": "phantasma_prime_set",
    "category": "weapon",
-   "set_price_ingame": 70,
+   "set_price_ingame": 65,
    "set_price_online": 60,
-   "parts_sum_ingame": 75,
-   "parts_sum_online": 65,
+   "parts_sum_ingame": 60,
+   "parts_sum_online": 60,
    "missing_parts": 0,
-   "difference_ingame": 5,
-   "difference_online": 5,
-   "pct_ingame": 7.1,
-   "pct_online": 8.3,
+   "difference_ingame": -5,
+   "difference_online": 0,
+   "pct_ingame": -7.7,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "phantasma_prime_barrel",
-     "ingame": 40,
-     "online": 30
+     "ingame": 29,
+     "online": 29
     },
     {
      "slug": "phantasma_prime_blueprint",
@@ -3818,13 +3818,13 @@
     },
     {
      "slug": "phantasma_prime_receiver",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "phantasma_prime_stock",
-     "ingame": 25,
-     "online": 25
+     "ingame": 20,
+     "online": 20
     }
    ]
   },
@@ -3832,15 +3832,15 @@
    "set": "Protea Prime Set",
    "slug": "protea_prime_set",
    "category": "warframe",
-   "set_price_ingame": 26,
-   "set_price_online": 26,
-   "parts_sum_ingame": 30,
-   "parts_sum_online": 24,
+   "set_price_ingame": 30,
+   "set_price_online": 27,
+   "parts_sum_ingame": 29,
+   "parts_sum_online": 29,
    "missing_parts": 0,
-   "difference_ingame": 4,
-   "difference_online": -2,
-   "pct_ingame": 15.4,
-   "pct_online": -7.7,
+   "difference_ingame": -1,
+   "difference_online": 2,
+   "pct_ingame": -3.3,
+   "pct_online": 7.4,
    "parts": [
     {
      "slug": "protea_prime_blueprint",
@@ -3855,11 +3855,11 @@
     {
      "slug": "protea_prime_chassis_blueprint",
      "ingame": 15,
-     "online": 10
+     "online": 15
     },
     {
      "slug": "protea_prime_systems_blueprint",
-     "ingame": 10,
+     "ingame": 9,
      "online": 9
     }
    ]
@@ -3868,15 +3868,15 @@
    "set": "Pyrana Prime Set",
    "slug": "pyrana_prime_set",
    "category": "weapon",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 47,
-   "parts_sum_online": 47,
+   "set_price_ingame": 60,
+   "set_price_online": 54,
+   "parts_sum_ingame": 51,
+   "parts_sum_online": 51,
    "missing_parts": 0,
-   "difference_ingame": -18,
-   "difference_online": -18,
-   "pct_ingame": -27.7,
-   "pct_online": -27.7,
+   "difference_ingame": -9,
+   "difference_online": -3,
+   "pct_ingame": -15.0,
+   "pct_online": -5.6,
    "parts": [
     {
      "slug": "pyrana_prime_barrel",
@@ -3885,13 +3885,13 @@
     },
     {
      "slug": "pyrana_prime_blueprint",
-     "ingame": 35,
-     "online": 35
+     "ingame": 40,
+     "online": 40
     },
     {
      "slug": "pyrana_prime_receiver",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -3911,13 +3911,13 @@
    "parts": [
     {
      "slug": "quassus_prime_blade",
-     "ingame": 9,
-     "online": 9
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "quassus_prime_blueprint",
-     "ingame": 3,
-     "online": 3
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "quassus_prime_handle",
@@ -3930,35 +3930,35 @@
    "set": "Rauta Prime Set",
    "slug": "rauta_prime_set",
    "category": "weapon",
-   "set_price_ingame": 87,
-   "set_price_online": 87,
-   "parts_sum_ingame": 62,
-   "parts_sum_online": 59,
+   "set_price_ingame": 90,
+   "set_price_online": 90,
+   "parts_sum_ingame": 69,
+   "parts_sum_online": 67,
    "missing_parts": 0,
-   "difference_ingame": -25,
-   "difference_online": -28,
-   "pct_ingame": -28.7,
-   "pct_online": -32.2,
+   "difference_ingame": -21,
+   "difference_online": -23,
+   "pct_ingame": -23.3,
+   "pct_online": -25.6,
    "parts": [
     {
      "slug": "rauta_prime_barrel",
-     "ingame": 7,
-     "online": 7
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "rauta_prime_blueprint",
-     "ingame": 15,
+     "ingame": 14,
      "online": 12
     },
     {
      "slug": "rauta_prime_receiver",
-     "ingame": 23,
-     "online": 23
+     "ingame": 25,
+     "online": 25
     },
     {
      "slug": "rauta_prime_stock",
-     "ingame": 17,
-     "online": 17
+     "ingame": 20,
+     "online": 20
     }
    ]
   },
@@ -3966,20 +3966,20 @@
    "set": "Reaper Prime Set",
    "slug": "reaper_prime_set",
    "category": "weapon",
-   "set_price_ingame": 29,
-   "set_price_online": 29,
-   "parts_sum_ingame": 23,
+   "set_price_ingame": 30,
+   "set_price_online": 30,
+   "parts_sum_ingame": 25,
    "parts_sum_online": 23,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -6,
-   "pct_ingame": -20.7,
-   "pct_online": -20.7,
+   "difference_ingame": -5,
+   "difference_online": -7,
+   "pct_ingame": -16.7,
+   "pct_online": -23.3,
    "parts": [
     {
      "slug": "reaper_prime_blade",
-     "ingame": 8,
-     "online": 8
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "reaper_prime_blueprint",
@@ -3989,7 +3989,7 @@
     {
      "slug": "reaper_prime_handle",
      "ingame": 7,
-     "online": 7
+     "online": 5
     }
    ]
   },
@@ -3997,15 +3997,15 @@
    "set": "Redeemer Prime Set",
    "slug": "redeemer_prime_set",
    "category": "weapon",
-   "set_price_ingame": 39,
-   "set_price_online": 39,
-   "parts_sum_ingame": 30,
-   "parts_sum_online": 30,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
+   "parts_sum_ingame": 34,
+   "parts_sum_online": 34,
    "missing_parts": 0,
-   "difference_ingame": -9,
-   "difference_online": -9,
-   "pct_ingame": -23.1,
-   "pct_online": -23.1,
+   "difference_ingame": -6,
+   "difference_online": -6,
+   "pct_ingame": -15.0,
+   "pct_online": -15.0,
    "parts": [
     {
      "slug": "redeemer_prime_blade",
@@ -4014,13 +4014,13 @@
     },
     {
      "slug": "redeemer_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "redeemer_prime_handle",
-     "ingame": 20,
-     "online": 20
+     "ingame": 25,
+     "online": 25
     }
    ]
   },
@@ -4028,19 +4028,19 @@
    "set": "Revenant Prime Set",
    "slug": "revenant_prime_set",
    "category": "warframe",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 43,
-   "parts_sum_online": 38,
+   "set_price_ingame": 45,
+   "set_price_online": 45,
+   "parts_sum_ingame": 40,
+   "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": -7,
-   "difference_online": -12,
-   "pct_ingame": -14.0,
-   "pct_online": -24.0,
+   "difference_ingame": -5,
+   "difference_online": -5,
+   "pct_ingame": -11.1,
+   "pct_online": -11.1,
    "parts": [
     {
      "slug": "revenant_prime_blueprint",
-     "ingame": 23,
+     "ingame": 20,
      "online": 20
     },
     {
@@ -4051,7 +4051,7 @@
     {
      "slug": "revenant_prime_neuroptics_blueprint",
      "ingame": 7,
-     "online": 5
+     "online": 7
     },
     {
      "slug": "revenant_prime_systems_blueprint",
@@ -4064,30 +4064,30 @@
    "set": "Rhino Prime Set",
    "slug": "rhino_prime_set",
    "category": "warframe",
-   "set_price_ingame": 32,
-   "set_price_online": 32,
-   "parts_sum_ingame": 39,
-   "parts_sum_online": 39,
+   "set_price_ingame": 35,
+   "set_price_online": 35,
+   "parts_sum_ingame": 35,
+   "parts_sum_online": 35,
    "missing_parts": 0,
-   "difference_ingame": 7,
-   "difference_online": 7,
-   "pct_ingame": 21.9,
-   "pct_online": 21.9,
+   "difference_ingame": 0,
+   "difference_online": 0,
+   "pct_ingame": 0.0,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "rhino_prime_blueprint",
-     "ingame": 15,
-     "online": 15
+     "ingame": 12,
+     "online": 12
     },
     {
      "slug": "rhino_prime_chassis_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "rhino_prime_neuroptics_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "rhino_prime_systems_blueprint",
@@ -4100,25 +4100,25 @@
    "set": "Rubico Prime Set",
    "slug": "rubico_prime_set",
    "category": "weapon",
-   "set_price_ingame": 40,
-   "set_price_online": 40,
-   "parts_sum_ingame": 39,
-   "parts_sum_online": 39,
+   "set_price_ingame": 48,
+   "set_price_online": 30,
+   "parts_sum_ingame": 33,
+   "parts_sum_online": 33,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -1,
-   "pct_ingame": -2.5,
-   "pct_online": -2.5,
+   "difference_ingame": -15,
+   "difference_online": 3,
+   "pct_ingame": -31.2,
+   "pct_online": 10.0,
    "parts": [
     {
      "slug": "rubico_prime_barrel",
-     "ingame": 8,
-     "online": 8
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "rubico_prime_blueprint",
-     "ingame": 20,
-     "online": 20
+     "ingame": 18,
+     "online": 18
     },
     {
      "slug": "rubico_prime_receiver",
@@ -4127,8 +4127,8 @@
     },
     {
      "slug": "rubico_prime_stock",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -4136,25 +4136,25 @@
    "set": "Sarofang Prime Set",
    "slug": "sarofang_prime_set",
    "category": "weapon",
-   "set_price_ingame": 12,
-   "set_price_online": 12,
-   "parts_sum_ingame": 11,
-   "parts_sum_online": 10,
+   "set_price_ingame": 10,
+   "set_price_online": 10,
+   "parts_sum_ingame": 15,
+   "parts_sum_online": 15,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -2,
-   "pct_ingame": -8.3,
-   "pct_online": -16.7,
+   "difference_ingame": 5,
+   "difference_online": 5,
+   "pct_ingame": 50.0,
+   "pct_online": 50.0,
    "parts": [
     {
      "slug": "sarofang_prime_blade",
-     "ingame": 6,
-     "online": 6
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "sarofang_prime_blueprint",
      "ingame": 3,
-     "online": 2
+     "online": 3
     },
     {
      "slug": "sarofang_prime_handle",
@@ -4167,30 +4167,30 @@
    "set": "Saryn Prime Set",
    "slug": "saryn_prime_set",
    "category": "warframe",
-   "set_price_ingame": 45,
+   "set_price_ingame": 50,
    "set_price_online": 45,
-   "parts_sum_ingame": 38,
-   "parts_sum_online": 38,
+   "parts_sum_ingame": 43,
+   "parts_sum_online": 43,
    "missing_parts": 0,
    "difference_ingame": -7,
-   "difference_online": -7,
-   "pct_ingame": -15.6,
-   "pct_online": -15.6,
+   "difference_online": -2,
+   "pct_ingame": -14.0,
+   "pct_online": -4.4,
    "parts": [
     {
      "slug": "saryn_prime_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "saryn_prime_chassis_blueprint",
-     "ingame": 18,
-     "online": 18
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "saryn_prime_neuroptics_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "saryn_prime_systems_blueprint",
@@ -4203,15 +4203,15 @@
    "set": "Scindo Prime Set",
    "slug": "scindo_prime_set",
    "category": "weapon",
-   "set_price_ingame": 24,
-   "set_price_online": 24,
-   "parts_sum_ingame": 23,
-   "parts_sum_online": 23,
+   "set_price_ingame": 23,
+   "set_price_online": 23,
+   "parts_sum_ingame": 24,
+   "parts_sum_online": 24,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -1,
-   "pct_ingame": -4.2,
-   "pct_online": -4.2,
+   "difference_ingame": 1,
+   "difference_online": 1,
+   "pct_ingame": 4.3,
+   "pct_online": 4.3,
    "parts": [
     {
      "slug": "scindo_prime_blade",
@@ -4225,8 +4225,8 @@
     },
     {
      "slug": "scindo_prime_handle",
-     "ingame": 6,
-     "online": 6
+     "ingame": 7,
+     "online": 7
     }
    ]
   },
@@ -4234,35 +4234,35 @@
    "set": "Scourge Prime Set",
    "slug": "scourge_prime_set",
    "category": "weapon",
-   "set_price_ingame": 80,
-   "set_price_online": 80,
-   "parts_sum_ingame": 62,
-   "parts_sum_online": 58,
+   "set_price_ingame": 75,
+   "set_price_online": 75,
+   "parts_sum_ingame": 76,
+   "parts_sum_online": 76,
    "missing_parts": 0,
-   "difference_ingame": -18,
-   "difference_online": -22,
-   "pct_ingame": -22.5,
-   "pct_online": -27.5,
+   "difference_ingame": 1,
+   "difference_online": 1,
+   "pct_ingame": 1.3,
+   "pct_online": 1.3,
    "parts": [
     {
      "slug": "scourge_prime_barrel",
-     "ingame": 33,
-     "online": 30
+     "ingame": 39,
+     "online": 39
     },
     {
      "slug": "scourge_prime_blade",
      "ingame": 5,
-     "online": 4
+     "online": 5
     },
     {
      "slug": "scourge_prime_blueprint",
-     "ingame": 19,
-     "online": 19
+     "ingame": 25,
+     "online": 25
     },
     {
      "slug": "scourge_prime_handle",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     }
    ]
   },
@@ -4270,25 +4270,25 @@
    "set": "Sevagoth Prime Set",
    "slug": "sevagoth_prime_set",
    "category": "warframe",
-   "set_price_ingame": 29,
-   "set_price_online": 29,
-   "parts_sum_ingame": 25,
-   "parts_sum_online": 24,
+   "set_price_ingame": 25,
+   "set_price_online": 25,
+   "parts_sum_ingame": 27,
+   "parts_sum_online": 27,
    "missing_parts": 0,
-   "difference_ingame": -4,
-   "difference_online": -5,
-   "pct_ingame": -13.8,
-   "pct_online": -17.2,
+   "difference_ingame": 2,
+   "difference_online": 2,
+   "pct_ingame": 8.0,
+   "pct_online": 8.0,
    "parts": [
     {
      "slug": "sevagoth_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 2,
+     "online": 2
     },
     {
      "slug": "sevagoth_prime_chassis_blueprint",
-     "ingame": 16,
-     "online": 16
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "sevagoth_prime_neuroptics_blueprint",
@@ -4298,7 +4298,7 @@
     {
      "slug": "sevagoth_prime_systems_blueprint",
      "ingame": 3,
-     "online": 2
+     "online": 3
     }
    ]
   },
@@ -4306,20 +4306,20 @@
    "set": "Shade Prime Set",
    "slug": "shade_prime_set",
    "category": "companion",
-   "set_price_ingame": 45,
+   "set_price_ingame": 48,
    "set_price_online": 45,
-   "parts_sum_ingame": 44,
-   "parts_sum_online": 44,
+   "parts_sum_ingame": 43,
+   "parts_sum_online": 42,
    "missing_parts": 0,
-   "difference_ingame": -1,
-   "difference_online": -1,
-   "pct_ingame": -2.2,
-   "pct_online": -2.2,
+   "difference_ingame": -5,
+   "difference_online": -3,
+   "pct_ingame": -10.4,
+   "pct_online": -6.7,
    "parts": [
     {
      "slug": "shade_prime_blueprint",
-     "ingame": 6,
-     "online": 6
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "shade_prime_carapace",
@@ -4328,12 +4328,12 @@
     },
     {
      "slug": "shade_prime_cerebrum",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "shade_prime_systems",
-     "ingame": 3,
+     "ingame": 4,
      "online": 3
     }
    ]
@@ -4342,30 +4342,30 @@
    "set": "Sicarus Prime Set",
    "slug": "sicarus_prime_set",
    "category": "weapon",
-   "set_price_ingame": 45,
-   "set_price_online": 45,
+   "set_price_ingame": 44,
+   "set_price_online": 44,
    "parts_sum_ingame": 43,
    "parts_sum_online": 43,
    "missing_parts": 0,
-   "difference_ingame": -2,
-   "difference_online": -2,
-   "pct_ingame": -4.4,
-   "pct_online": -4.4,
+   "difference_ingame": -1,
+   "difference_online": -1,
+   "pct_ingame": -2.3,
+   "pct_online": -2.3,
    "parts": [
     {
      "slug": "sicarus_prime_barrel",
-     "ingame": 8,
-     "online": 8
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "sicarus_prime_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "sicarus_prime_receiver",
-     "ingame": 27,
-     "online": 27
+     "ingame": 30,
+     "online": 30
     }
    ]
   },
@@ -4373,25 +4373,25 @@
    "set": "Silva & Aegis Prime Set",
    "slug": "silva_and_aegis_prime_set",
    "category": "weapon",
-   "set_price_ingame": 59,
-   "set_price_online": 59,
-   "parts_sum_ingame": 43,
-   "parts_sum_online": 42,
+   "set_price_ingame": 65,
+   "set_price_online": 60,
+   "parts_sum_ingame": 48,
+   "parts_sum_online": 48,
    "missing_parts": 0,
-   "difference_ingame": -16,
-   "difference_online": -17,
-   "pct_ingame": -27.1,
-   "pct_online": -28.8,
+   "difference_ingame": -17,
+   "difference_online": -12,
+   "pct_ingame": -26.2,
+   "pct_online": -20.0,
    "parts": [
     {
      "slug": "silva_and_aegis_prime_blade",
-     "ingame": 7,
-     "online": 7
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "silva_and_aegis_prime_blueprint",
      "ingame": 10,
-     "online": 9
+     "online": 10
     },
     {
      "slug": "silva_and_aegis_prime_guard",
@@ -4400,8 +4400,8 @@
     },
     {
      "slug": "silva_and_aegis_prime_hilt",
-     "ingame": 6,
-     "online": 6
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -4409,20 +4409,20 @@
    "set": "Soma Prime Set",
    "slug": "soma_prime_set",
    "category": "weapon",
-   "set_price_ingame": 45,
-   "set_price_online": 45,
-   "parts_sum_ingame": 39,
-   "parts_sum_online": 34,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
+   "parts_sum_ingame": 36,
+   "parts_sum_online": 36,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -11,
-   "pct_ingame": -13.3,
-   "pct_online": -24.4,
+   "difference_ingame": -4,
+   "difference_online": -4,
+   "pct_ingame": -10.0,
+   "pct_online": -10.0,
    "parts": [
     {
      "slug": "soma_prime_barrel",
-     "ingame": 7,
-     "online": 7
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "soma_prime_blueprint",
@@ -4431,12 +4431,12 @@
     },
     {
      "slug": "soma_prime_receiver",
-     "ingame": 8,
-     "online": 8
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "soma_prime_stock",
-     "ingame": 20,
+     "ingame": 15,
      "online": 15
     }
    ]
@@ -4445,30 +4445,30 @@
    "set": "Spira Prime Set",
    "slug": "spira_prime_set",
    "category": "weapon",
-   "set_price_ingame": 87,
-   "set_price_online": 87,
-   "parts_sum_ingame": 42,
-   "parts_sum_online": 42,
+   "set_price_ingame": 88,
+   "set_price_online": 88,
+   "parts_sum_ingame": 44,
+   "parts_sum_online": 44,
    "missing_parts": 0,
-   "difference_ingame": -45,
-   "difference_online": -45,
-   "pct_ingame": -51.7,
-   "pct_online": -51.7,
+   "difference_ingame": -44,
+   "difference_online": -44,
+   "pct_ingame": -50.0,
+   "pct_online": -50.0,
    "parts": [
     {
      "slug": "spira_prime_blade",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "spira_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "spira_prime_pouch",
-     "ingame": 28,
-     "online": 28
+     "ingame": 30,
+     "online": 30
     }
    ]
   },
@@ -4476,20 +4476,20 @@
    "set": "Steflos Prime Set",
    "slug": "steflos_prime_set",
    "category": "weapon",
-   "set_price_ingame": 29,
-   "set_price_online": 29,
-   "parts_sum_ingame": 20,
-   "parts_sum_online": 18,
+   "set_price_ingame": 25,
+   "set_price_online": 25,
+   "parts_sum_ingame": 22,
+   "parts_sum_online": 22,
    "missing_parts": 0,
-   "difference_ingame": -9,
-   "difference_online": -11,
-   "pct_ingame": -31.0,
-   "pct_online": -37.9,
+   "difference_ingame": -3,
+   "difference_online": -3,
+   "pct_ingame": -12.0,
+   "pct_online": -12.0,
    "parts": [
     {
      "slug": "steflos_prime_barrel",
-     "ingame": 7,
-     "online": 7
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "steflos_prime_blueprint",
@@ -4498,13 +4498,13 @@
     },
     {
      "slug": "steflos_prime_receiver",
-     "ingame": 4,
-     "online": 4
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "steflos_prime_stock",
-     "ingame": 5,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     }
    ]
   },
@@ -4512,15 +4512,15 @@
    "set": "Stradavar Prime Set",
    "slug": "stradavar_prime_set",
    "category": "weapon",
-   "set_price_ingame": 35,
-   "set_price_online": 35,
-   "parts_sum_ingame": 29,
-   "parts_sum_online": 28,
+   "set_price_ingame": 30,
+   "set_price_online": 30,
+   "parts_sum_ingame": 30,
+   "parts_sum_online": 27,
    "missing_parts": 0,
-   "difference_ingame": -6,
-   "difference_online": -7,
-   "pct_ingame": -17.1,
-   "pct_online": -20.0,
+   "difference_ingame": 0,
+   "difference_online": -3,
+   "pct_ingame": 0.0,
+   "pct_online": -10.0,
    "parts": [
     {
      "slug": "stradavar_prime_barrel",
@@ -4534,12 +4534,12 @@
     },
     {
      "slug": "stradavar_prime_receiver",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "stradavar_prime_stock",
-     "ingame": 8,
+     "ingame": 10,
      "online": 7
     }
    ]
@@ -4550,13 +4550,13 @@
    "category": "weapon",
    "set_price_ingame": 35,
    "set_price_online": 35,
-   "parts_sum_ingame": 26,
-   "parts_sum_online": 26,
+   "parts_sum_ingame": 34,
+   "parts_sum_online": 34,
    "missing_parts": 0,
-   "difference_ingame": -9,
-   "difference_online": -9,
-   "pct_ingame": -25.7,
-   "pct_online": -25.7,
+   "difference_ingame": -1,
+   "difference_online": -1,
+   "pct_ingame": -2.9,
+   "pct_online": -2.9,
    "parts": [
     {
      "slug": "strun_prime_barrel",
@@ -4565,18 +4565,18 @@
     },
     {
      "slug": "strun_prime_blueprint",
+     "ingame": 11,
+     "online": 11
+    },
+    {
+     "slug": "strun_prime_receiver",
      "ingame": 10,
      "online": 10
     },
     {
-     "slug": "strun_prime_receiver",
-     "ingame": 5,
-     "online": 5
-    },
-    {
      "slug": "strun_prime_stock",
-     "ingame": 6,
-     "online": 6
+     "ingame": 8,
+     "online": 8
     }
    ]
   },
@@ -4584,35 +4584,35 @@
    "set": "Styanax Prime Set",
    "slug": "styanax_prime_set",
    "category": "warframe",
-   "set_price_ingame": 34,
-   "set_price_online": 34,
-   "parts_sum_ingame": 22,
-   "parts_sum_online": 20,
+   "set_price_ingame": 33,
+   "set_price_online": 33,
+   "parts_sum_ingame": 23,
+   "parts_sum_online": 22,
    "missing_parts": 0,
-   "difference_ingame": -12,
-   "difference_online": -14,
-   "pct_ingame": -35.3,
-   "pct_online": -41.2,
+   "difference_ingame": -10,
+   "difference_online": -11,
+   "pct_ingame": -30.3,
+   "pct_online": -33.3,
    "parts": [
     {
      "slug": "styanax_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "styanax_prime_chassis_blueprint",
-     "ingame": 4,
+     "ingame": 5,
      "online": 4
     },
     {
      "slug": "styanax_prime_neuroptics_blueprint",
      "ingame": 10,
-     "online": 9
+     "online": 10
     },
     {
      "slug": "styanax_prime_systems_blueprint",
-     "ingame": 3,
-     "online": 2
+     "ingame": 5,
+     "online": 5
     }
    ]
   },
@@ -4620,20 +4620,20 @@
    "set": "Sybaris Prime Set",
    "slug": "sybaris_prime_set",
    "category": "weapon",
-   "set_price_ingame": 70,
-   "set_price_online": 70,
-   "parts_sum_ingame": 58,
-   "parts_sum_online": 53,
+   "set_price_ingame": 74,
+   "set_price_online": 74,
+   "parts_sum_ingame": 59,
+   "parts_sum_online": 54,
    "missing_parts": 0,
-   "difference_ingame": -12,
-   "difference_online": -17,
-   "pct_ingame": -17.1,
-   "pct_online": -24.3,
+   "difference_ingame": -15,
+   "difference_online": -20,
+   "pct_ingame": -20.3,
+   "pct_online": -27.0,
    "parts": [
     {
      "slug": "sybaris_prime_barrel",
-     "ingame": 35,
-     "online": 30
+     "ingame": 39,
+     "online": 35
     },
     {
      "slug": "sybaris_prime_blueprint",
@@ -4642,12 +4642,12 @@
     },
     {
      "slug": "sybaris_prime_receiver",
-     "ingame": 10,
-     "online": 10
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "sybaris_prime_stock",
-     "ingame": 8,
+     "ingame": 9,
      "online": 8
     }
    ]
@@ -4656,30 +4656,30 @@
    "set": "Tatsu Prime Set",
    "slug": "tatsu_prime_set",
    "category": "weapon",
-   "set_price_ingame": 29,
-   "set_price_online": 28,
-   "parts_sum_ingame": 24,
-   "parts_sum_online": 21,
+   "set_price_ingame": 25,
+   "set_price_online": 25,
+   "parts_sum_ingame": 33,
+   "parts_sum_online": 33,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -7,
-   "pct_ingame": -17.2,
-   "pct_online": -25.0,
+   "difference_ingame": 8,
+   "difference_online": 8,
+   "pct_ingame": 32.0,
+   "pct_online": 32.0,
    "parts": [
     {
      "slug": "tatsu_prime_blade",
-     "ingame": 4,
-     "online": 3
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "tatsu_prime_blueprint",
      "ingame": 4,
-     "online": 2
+     "online": 4
     },
     {
      "slug": "tatsu_prime_handle",
-     "ingame": 16,
-     "online": 16
+     "ingame": 24,
+     "online": 24
     }
    ]
   },
@@ -4687,20 +4687,20 @@
    "set": "Tekko Prime Set",
    "slug": "tekko_prime_set",
    "category": "weapon",
-   "set_price_ingame": 75,
-   "set_price_online": 75,
-   "parts_sum_ingame": 34,
-   "parts_sum_online": 34,
+   "set_price_ingame": 79,
+   "set_price_online": 79,
+   "parts_sum_ingame": 27,
+   "parts_sum_online": 27,
    "missing_parts": 0,
-   "difference_ingame": -41,
-   "difference_online": -41,
-   "pct_ingame": -54.7,
-   "pct_online": -54.7,
+   "difference_ingame": -52,
+   "difference_online": -52,
+   "pct_ingame": -65.8,
+   "pct_online": -65.8,
    "parts": [
     {
      "slug": "tekko_prime_blade",
-     "ingame": 22,
-     "online": 22
+     "ingame": 15,
+     "online": 15
     },
     {
      "slug": "tekko_prime_blueprint",
@@ -4718,19 +4718,19 @@
    "set": "Tenora Prime Set",
    "slug": "tenora_prime_set",
    "category": "weapon",
-   "set_price_ingame": 75,
-   "set_price_online": 75,
-   "parts_sum_ingame": 58,
-   "parts_sum_online": 56,
+   "set_price_ingame": 74,
+   "set_price_online": 74,
+   "parts_sum_ingame": 61,
+   "parts_sum_online": 58,
    "missing_parts": 0,
-   "difference_ingame": -17,
-   "difference_online": -19,
-   "pct_ingame": -22.7,
-   "pct_online": -25.3,
+   "difference_ingame": -13,
+   "difference_online": -16,
+   "pct_ingame": -17.6,
+   "pct_online": -21.6,
    "parts": [
     {
      "slug": "tenora_prime_barrel",
-     "ingame": 15,
+     "ingame": 18,
      "online": 15
     },
     {
@@ -4740,13 +4740,13 @@
     },
     {
      "slug": "tenora_prime_receiver",
-     "ingame": 25,
-     "online": 25
+     "ingame": 29,
+     "online": 29
     },
     {
      "slug": "tenora_prime_stock",
-     "ingame": 14,
-     "online": 12
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -4754,20 +4754,20 @@
    "set": "Tiberon Prime Set",
    "slug": "tiberon_prime_set",
    "category": "weapon",
-   "set_price_ingame": 55,
-   "set_price_online": 55,
-   "parts_sum_ingame": 47,
-   "parts_sum_online": 47,
+   "set_price_ingame": 60,
+   "set_price_online": 60,
+   "parts_sum_ingame": 71,
+   "parts_sum_online": 71,
    "missing_parts": 0,
-   "difference_ingame": -8,
-   "difference_online": -8,
-   "pct_ingame": -14.5,
-   "pct_online": -14.5,
+   "difference_ingame": 11,
+   "difference_online": 11,
+   "pct_ingame": 18.3,
+   "pct_online": 18.3,
    "parts": [
     {
      "slug": "tiberon_prime_barrel",
-     "ingame": 10,
-     "online": 10
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "tiberon_prime_blueprint",
@@ -4776,13 +4776,13 @@
     },
     {
      "slug": "tiberon_prime_receiver",
-     "ingame": 9,
-     "online": 9
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "tiberon_prime_stock",
-     "ingame": 24,
-     "online": 24
+     "ingame": 44,
+     "online": 44
     }
    ]
   },
@@ -4790,30 +4790,30 @@
    "set": "Tigris Prime Set",
    "slug": "tigris_prime_set",
    "category": "weapon",
-   "set_price_ingame": 50,
-   "set_price_online": 50,
-   "parts_sum_ingame": 45,
-   "parts_sum_online": 45,
+   "set_price_ingame": 55,
+   "set_price_online": 55,
+   "parts_sum_ingame": 46,
+   "parts_sum_online": 46,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -5,
-   "pct_ingame": -10.0,
-   "pct_online": -10.0,
+   "difference_ingame": -9,
+   "difference_online": -9,
+   "pct_ingame": -16.4,
+   "pct_online": -16.4,
    "parts": [
     {
      "slug": "tigris_prime_barrel",
-     "ingame": 6,
-     "online": 6
+     "ingame": 5,
+     "online": 5
     },
     {
      "slug": "tigris_prime_blueprint",
-     "ingame": 24,
-     "online": 24
+     "ingame": 25,
+     "online": 25
     },
     {
      "slug": "tigris_prime_receiver",
-     "ingame": 9,
-     "online": 9
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "tigris_prime_stock",
@@ -4826,30 +4826,30 @@
    "set": "Tipedo Prime Set",
    "slug": "tipedo_prime_set",
    "category": "weapon",
-   "set_price_ingame": 77,
-   "set_price_online": 77,
-   "parts_sum_ingame": 49,
-   "parts_sum_online": 43,
+   "set_price_ingame": 64,
+   "set_price_online": 64,
+   "parts_sum_ingame": 45,
+   "parts_sum_online": 44,
    "missing_parts": 0,
-   "difference_ingame": -28,
-   "difference_online": -34,
-   "pct_ingame": -36.4,
-   "pct_online": -44.2,
+   "difference_ingame": -19,
+   "difference_online": -20,
+   "pct_ingame": -29.7,
+   "pct_online": -31.2,
    "parts": [
     {
      "slug": "tipedo_prime_blueprint",
-     "ingame": 4,
-     "online": 4
+     "ingame": 3,
+     "online": 3
     },
     {
      "slug": "tipedo_prime_handle",
-     "ingame": 31,
-     "online": 25
+     "ingame": 32,
+     "online": 31
     },
     {
      "slug": "tipedo_prime_ornament",
-     "ingame": 14,
-     "online": 14
+     "ingame": 10,
+     "online": 10
     }
    ]
   },
@@ -4857,35 +4857,35 @@
    "set": "Titania Prime Set",
    "slug": "titania_prime_set",
    "category": "warframe",
-   "set_price_ingame": 65,
-   "set_price_online": 65,
-   "parts_sum_ingame": 57,
+   "set_price_ingame": 63,
+   "set_price_online": 63,
+   "parts_sum_ingame": 55,
    "parts_sum_online": 55,
    "missing_parts": 0,
    "difference_ingame": -8,
-   "difference_online": -10,
-   "pct_ingame": -12.3,
-   "pct_online": -15.4,
+   "difference_online": -8,
+   "pct_ingame": -12.7,
+   "pct_online": -12.7,
    "parts": [
     {
      "slug": "titania_prime_blueprint",
-     "ingame": 10,
+     "ingame": 8,
      "online": 8
     },
     {
      "slug": "titania_prime_chassis_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "titania_prime_neuroptics_blueprint",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "titania_prime_systems_blueprint",
-     "ingame": 30,
-     "online": 30
+     "ingame": 32,
+     "online": 32
     }
    ]
   },
@@ -4894,24 +4894,24 @@
    "slug": "trinity_prime_set",
    "category": "warframe",
    "set_price_ingame": 50,
-   "set_price_online": 45,
-   "parts_sum_ingame": 40,
-   "parts_sum_online": 37,
+   "set_price_online": 50,
+   "parts_sum_ingame": 39,
+   "parts_sum_online": 39,
    "missing_parts": 0,
-   "difference_ingame": -10,
-   "difference_online": -8,
-   "pct_ingame": -20.0,
-   "pct_online": -17.8,
+   "difference_ingame": -11,
+   "difference_online": -11,
+   "pct_ingame": -22.0,
+   "pct_online": -22.0,
    "parts": [
     {
      "slug": "trinity_prime_blueprint",
-     "ingame": 15,
-     "online": 12
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "trinity_prime_chassis_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "trinity_prime_neuroptics_blueprint",
@@ -4929,20 +4929,20 @@
    "set": "Trumna Prime Set",
    "slug": "trumna_prime_set",
    "category": "weapon",
-   "set_price_ingame": 25,
-   "set_price_online": 25,
-   "parts_sum_ingame": 27,
-   "parts_sum_online": 25,
+   "set_price_ingame": 20,
+   "set_price_online": 20,
+   "parts_sum_ingame": 41,
+   "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": 2,
-   "difference_online": 0,
-   "pct_ingame": 8.0,
-   "pct_online": 0.0,
+   "difference_ingame": 21,
+   "difference_online": 20,
+   "pct_ingame": 105.0,
+   "pct_online": 100.0,
    "parts": [
     {
      "slug": "trumna_prime_barrel",
-     "ingame": 10,
-     "online": 10
+     "ingame": 25,
+     "online": 25
     },
     {
      "slug": "trumna_prime_blueprint",
@@ -4951,13 +4951,13 @@
     },
     {
      "slug": "trumna_prime_receiver",
-     "ingame": 12,
-     "online": 10
+     "ingame": 11,
+     "online": 11
     },
     {
      "slug": "trumna_prime_stock",
      "ingame": 4,
-     "online": 4
+     "online": 3
     }
    ]
   },
@@ -4982,18 +4982,18 @@
     },
     {
      "slug": "vadarya_prime_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "vadarya_prime_receiver",
-     "ingame": 2,
-     "online": 2
+     "ingame": 1,
+     "online": 1
     },
     {
      "slug": "vadarya_prime_stock",
-     "ingame": 4,
-     "online": 4
+     "ingame": 3,
+     "online": 3
     }
    ]
   },
@@ -5001,15 +5001,15 @@
    "set": "Valkyr Prime Set",
    "slug": "valkyr_prime_set",
    "category": "warframe",
-   "set_price_ingame": 69,
-   "set_price_online": 69,
+   "set_price_ingame": 65,
+   "set_price_online": 65,
    "parts_sum_ingame": 59,
    "parts_sum_online": 59,
    "missing_parts": 0,
-   "difference_ingame": -10,
-   "difference_online": -10,
-   "pct_ingame": -14.5,
-   "pct_online": -14.5,
+   "difference_ingame": -6,
+   "difference_online": -6,
+   "pct_ingame": -9.2,
+   "pct_online": -9.2,
    "parts": [
     {
      "slug": "valkyr_prime_blueprint",
@@ -5018,18 +5018,18 @@
     },
     {
      "slug": "valkyr_prime_chassis_blueprint",
-     "ingame": 35,
-     "online": 35
+     "ingame": 34,
+     "online": 34
     },
     {
      "slug": "valkyr_prime_neuroptics_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "valkyr_prime_systems_blueprint",
-     "ingame": 11,
-     "online": 11
+     "ingame": 13,
+     "online": 13
     }
    ]
   },
@@ -5037,30 +5037,30 @@
    "set": "Vasto Prime Set",
    "slug": "vasto_prime_set",
    "category": "weapon",
-   "set_price_ingame": 25,
-   "set_price_online": 25,
-   "parts_sum_ingame": 18,
-   "parts_sum_online": 18,
+   "set_price_ingame": 22,
+   "set_price_online": 22,
+   "parts_sum_ingame": 25,
+   "parts_sum_online": 25,
    "missing_parts": 0,
-   "difference_ingame": -7,
-   "difference_online": -7,
-   "pct_ingame": -28.0,
-   "pct_online": -28.0,
+   "difference_ingame": 3,
+   "difference_online": 3,
+   "pct_ingame": 13.6,
+   "pct_online": 13.6,
    "parts": [
     {
      "slug": "vasto_prime_barrel",
+     "ingame": 10,
+     "online": 10
+    },
+    {
+     "slug": "vasto_prime_blueprint",
      "ingame": 7,
      "online": 7
     },
     {
-     "slug": "vasto_prime_blueprint",
-     "ingame": 5,
-     "online": 5
-    },
-    {
      "slug": "vasto_prime_receiver",
-     "ingame": 6,
-     "online": 6
+     "ingame": 8,
+     "online": 8
     }
    ]
   },
@@ -5068,30 +5068,30 @@
    "set": "Vauban Prime Set",
    "slug": "vauban_prime_set",
    "category": "warframe",
-   "set_price_ingame": 105,
-   "set_price_online": 105,
-   "parts_sum_ingame": 94,
-   "parts_sum_online": 94,
+   "set_price_ingame": 104,
+   "set_price_online": 104,
+   "parts_sum_ingame": 98,
+   "parts_sum_online": 98,
    "missing_parts": 0,
-   "difference_ingame": -11,
-   "difference_online": -11,
-   "pct_ingame": -10.5,
-   "pct_online": -10.5,
+   "difference_ingame": -6,
+   "difference_online": -6,
+   "pct_ingame": -5.8,
+   "pct_online": -5.8,
    "parts": [
     {
      "slug": "vauban_prime_blueprint",
-     "ingame": 14,
-     "online": 14
+     "ingame": 13,
+     "online": 13
     },
     {
      "slug": "vauban_prime_chassis_blueprint",
-     "ingame": 17,
-     "online": 17
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "vauban_prime_neuroptics_blueprint",
-     "ingame": 28,
-     "online": 28
+     "ingame": 30,
+     "online": 30
     },
     {
      "slug": "vauban_prime_systems_blueprint",
@@ -5104,20 +5104,20 @@
    "set": "Vectis Prime Set",
    "slug": "vectis_prime_set",
    "category": "weapon",
-   "set_price_ingame": 85,
-   "set_price_online": 85,
+   "set_price_ingame": 89,
+   "set_price_online": 89,
    "parts_sum_ingame": 62,
    "parts_sum_online": 62,
    "missing_parts": 0,
-   "difference_ingame": -23,
-   "difference_online": -23,
-   "pct_ingame": -27.1,
-   "pct_online": -27.1,
+   "difference_ingame": -27,
+   "difference_online": -27,
+   "pct_ingame": -30.3,
+   "pct_online": -30.3,
    "parts": [
     {
      "slug": "vectis_prime_barrel",
-     "ingame": 11,
-     "online": 11
+     "ingame": 10,
+     "online": 10
     },
     {
      "slug": "vectis_prime_blueprint",
@@ -5131,8 +5131,8 @@
     },
     {
      "slug": "vectis_prime_stock",
-     "ingame": 14,
-     "online": 14
+     "ingame": 15,
+     "online": 15
     }
    ]
   },
@@ -5142,18 +5142,18 @@
    "category": "weapon",
    "set_price_ingame": 15,
    "set_price_online": 8,
-   "parts_sum_ingame": 17,
+   "parts_sum_ingame": 16,
    "parts_sum_online": 16,
    "missing_parts": 0,
-   "difference_ingame": 2,
+   "difference_ingame": 1,
    "difference_online": 8,
-   "pct_ingame": 13.3,
+   "pct_ingame": 6.7,
    "pct_online": 100.0,
    "parts": [
     {
      "slug": "velox_prime_barrel",
      "ingame": 10,
-     "online": 9
+     "online": 10
     },
     {
      "slug": "velox_prime_blueprint",
@@ -5162,8 +5162,8 @@
     },
     {
      "slug": "velox_prime_receiver",
-     "ingame": 5,
-     "online": 5
+     "ingame": 4,
+     "online": 4
     }
    ]
   },
@@ -5173,13 +5173,13 @@
    "category": "weapon",
    "set_price_ingame": 10,
    "set_price_online": 10,
-   "parts_sum_ingame": 11,
-   "parts_sum_online": 11,
+   "parts_sum_ingame": 12,
+   "parts_sum_online": 12,
    "missing_parts": 0,
-   "difference_ingame": 1,
-   "difference_online": 1,
-   "pct_ingame": 10.0,
-   "pct_online": 10.0,
+   "difference_ingame": 2,
+   "difference_online": 2,
+   "pct_ingame": 20.0,
+   "pct_online": 20.0,
    "parts": [
     {
      "slug": "venato_prime_blade",
@@ -5193,8 +5193,8 @@
     },
     {
      "slug": "venato_prime_handle",
-     "ingame": 2,
-     "online": 2
+     "ingame": 3,
+     "online": 3
     }
    ]
   },
@@ -5202,20 +5202,20 @@
    "set": "Venka Prime Set",
    "slug": "venka_prime_set",
    "category": "weapon",
-   "set_price_ingame": 60,
-   "set_price_online": 60,
-   "parts_sum_ingame": 37,
-   "parts_sum_online": 37,
+   "set_price_ingame": 59,
+   "set_price_online": 55,
+   "parts_sum_ingame": 36,
+   "parts_sum_online": 35,
    "missing_parts": 0,
    "difference_ingame": -23,
-   "difference_online": -23,
-   "pct_ingame": -38.3,
-   "pct_online": -38.3,
+   "difference_online": -20,
+   "pct_ingame": -39.0,
+   "pct_online": -36.4,
    "parts": [
     {
      "slug": "venka_prime_blades",
-     "ingame": 8,
-     "online": 8
+     "ingame": 7,
+     "online": 7
     },
     {
      "slug": "venka_prime_blueprint",
@@ -5225,7 +5225,7 @@
     {
      "slug": "venka_prime_gauntlet",
      "ingame": 25,
-     "online": 25
+     "online": 24
     }
    ]
   },
@@ -5233,30 +5233,30 @@
    "set": "Vitrica Prime Set",
    "slug": "vitrica_prime_set",
    "category": "weapon",
-   "set_price_ingame": 80,
-   "set_price_online": 80,
-   "parts_sum_ingame": 42,
-   "parts_sum_online": 42,
+   "set_price_ingame": 68,
+   "set_price_online": 68,
+   "parts_sum_ingame": 44,
+   "parts_sum_online": 44,
    "missing_parts": 0,
-   "difference_ingame": -38,
-   "difference_online": -38,
-   "pct_ingame": -47.5,
-   "pct_online": -47.5,
+   "difference_ingame": -24,
+   "difference_online": -24,
+   "pct_ingame": -35.3,
+   "pct_online": -35.3,
    "parts": [
     {
      "slug": "vitrica_prime_blade",
-     "ingame": 13,
-     "online": 13
+     "ingame": 12,
+     "online": 12
     },
     {
      "slug": "vitrica_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "vitrica_prime_handle",
-     "ingame": 19,
-     "online": 19
+     "ingame": 23,
+     "online": 23
     }
    ]
   },
@@ -5264,15 +5264,15 @@
    "set": "Volnus Prime Set",
    "slug": "volnus_prime_set",
    "category": "weapon",
-   "set_price_ingame": 32,
-   "set_price_online": 32,
-   "parts_sum_ingame": 28,
-   "parts_sum_online": 28,
+   "set_price_ingame": 30,
+   "set_price_online": 30,
+   "parts_sum_ingame": 40,
+   "parts_sum_online": 40,
    "missing_parts": 0,
-   "difference_ingame": -4,
-   "difference_online": -4,
-   "pct_ingame": -12.5,
-   "pct_online": -12.5,
+   "difference_ingame": 10,
+   "difference_online": 10,
+   "pct_ingame": 33.3,
+   "pct_online": 33.3,
    "parts": [
     {
      "slug": "volnus_prime_blueprint",
@@ -5281,13 +5281,13 @@
     },
     {
      "slug": "volnus_prime_handle",
-     "ingame": 19,
-     "online": 19
+     "ingame": 30,
+     "online": 30
     },
     {
      "slug": "volnus_prime_head",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -5295,15 +5295,15 @@
    "set": "Volt Prime Set",
    "slug": "volt_prime_set",
    "category": "warframe",
-   "set_price_ingame": 39,
-   "set_price_online": 39,
+   "set_price_ingame": 40,
+   "set_price_online": 40,
    "parts_sum_ingame": 36,
-   "parts_sum_online": 36,
+   "parts_sum_online": 35,
    "missing_parts": 0,
-   "difference_ingame": -3,
-   "difference_online": -3,
-   "pct_ingame": -7.7,
-   "pct_online": -7.7,
+   "difference_ingame": -4,
+   "difference_online": -5,
+   "pct_ingame": -10.0,
+   "pct_online": -12.5,
    "parts": [
     {
      "slug": "volt_prime_blueprint",
@@ -5312,8 +5312,8 @@
     },
     {
      "slug": "volt_prime_chassis_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 7,
+     "online": 6
     },
     {
      "slug": "volt_prime_neuroptics_blueprint",
@@ -5322,8 +5322,8 @@
     },
     {
      "slug": "volt_prime_systems_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 6,
+     "online": 6
     }
    ]
   },
@@ -5331,25 +5331,25 @@
    "set": "Voruna Prime Set",
    "slug": "voruna_prime_set",
    "category": "warframe",
-   "set_price_ingame": 30,
-   "set_price_online": 30,
-   "parts_sum_ingame": 27,
-   "parts_sum_online": 26,
+   "set_price_ingame": 38,
+   "set_price_online": 38,
+   "parts_sum_ingame": 35,
+   "parts_sum_online": 35,
    "missing_parts": 0,
    "difference_ingame": -3,
-   "difference_online": -4,
-   "pct_ingame": -10.0,
-   "pct_online": -13.3,
+   "difference_online": -3,
+   "pct_ingame": -7.9,
+   "pct_online": -7.9,
    "parts": [
     {
      "slug": "voruna_prime_blueprint",
-     "ingame": 15,
-     "online": 15
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "voruna_prime_chassis_blueprint",
      "ingame": 5,
-     "online": 4
+     "online": 5
     },
     {
      "slug": "voruna_prime_neuroptics_blueprint",
@@ -5358,8 +5358,8 @@
     },
     {
      "slug": "voruna_prime_systems_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 8,
+     "online": 8
     }
    ]
   },
@@ -5367,35 +5367,35 @@
    "set": "Wisp Prime Set",
    "slug": "wisp_prime_set",
    "category": "warframe",
-   "set_price_ingame": 59,
-   "set_price_online": 59,
-   "parts_sum_ingame": 54,
-   "parts_sum_online": 52,
+   "set_price_ingame": 60,
+   "set_price_online": 60,
+   "parts_sum_ingame": 57,
+   "parts_sum_online": 56,
    "missing_parts": 0,
-   "difference_ingame": -5,
-   "difference_online": -7,
-   "pct_ingame": -8.5,
-   "pct_online": -11.9,
+   "difference_ingame": -3,
+   "difference_online": -4,
+   "pct_ingame": -5.0,
+   "pct_online": -6.7,
    "parts": [
     {
      "slug": "wisp_prime_blueprint",
-     "ingame": 29,
+     "ingame": 30,
      "online": 29
     },
     {
      "slug": "wisp_prime_chassis_blueprint",
-     "ingame": 15,
-     "online": 15
+     "ingame": 20,
+     "online": 20
     },
     {
      "slug": "wisp_prime_neuroptics_blueprint",
-     "ingame": 5,
-     "online": 3
+     "ingame": 4,
+     "online": 4
     },
     {
      "slug": "wisp_prime_systems_blueprint",
-     "ingame": 5,
-     "online": 5
+     "ingame": 3,
+     "online": 3
     }
    ]
   },
@@ -5405,33 +5405,33 @@
    "category": "warframe",
    "set_price_ingame": 69,
    "set_price_online": 69,
-   "parts_sum_ingame": 58,
-   "parts_sum_online": 58,
+   "parts_sum_ingame": 61,
+   "parts_sum_online": 60,
    "missing_parts": 0,
-   "difference_ingame": -11,
-   "difference_online": -11,
-   "pct_ingame": -15.9,
-   "pct_online": -15.9,
+   "difference_ingame": -8,
+   "difference_online": -9,
+   "pct_ingame": -11.6,
+   "pct_online": -13.0,
    "parts": [
     {
      "slug": "wukong_prime_blueprint",
-     "ingame": 30,
-     "online": 30
+     "ingame": 29,
+     "online": 29
     },
     {
      "slug": "wukong_prime_chassis_blueprint",
      "ingame": 9,
-     "online": 9
-    },
-    {
-     "slug": "wukong_prime_neuroptics_blueprint",
-     "ingame": 8,
      "online": 8
     },
     {
+     "slug": "wukong_prime_neuroptics_blueprint",
+     "ingame": 9,
+     "online": 9
+    },
+    {
      "slug": "wukong_prime_systems_blueprint",
-     "ingame": 11,
-     "online": 11
+     "ingame": 14,
+     "online": 14
     }
    ]
   },
@@ -5439,35 +5439,35 @@
    "set": "Wyrm Prime Set",
    "slug": "wyrm_prime_set",
    "category": "companion",
-   "set_price_ingame": 55,
-   "set_price_online": 55,
-   "parts_sum_ingame": 66,
-   "parts_sum_online": 58,
+   "set_price_ingame": 58,
+   "set_price_online": 58,
+   "parts_sum_ingame": 71,
+   "parts_sum_online": 61,
    "missing_parts": 0,
-   "difference_ingame": 11,
+   "difference_ingame": 13,
    "difference_online": 3,
-   "pct_ingame": 20.0,
-   "pct_online": 5.5,
+   "pct_ingame": 22.4,
+   "pct_online": 5.2,
    "parts": [
     {
      "slug": "wyrm_prime_blueprint",
-     "ingame": 10,
-     "online": 10
+     "ingame": 24,
+     "online": 24
     },
     {
      "slug": "wyrm_prime_carapace",
-     "ingame": 18,
-     "online": 10
+     "ingame": 8,
+     "online": 8
     },
     {
      "slug": "wyrm_prime_cerebrum",
-     "ingame": 15,
-     "online": 15
+     "ingame": 9,
+     "online": 9
     },
     {
      "slug": "wyrm_prime_systems",
-     "ingame": 23,
-     "online": 23
+     "ingame": 30,
+     "online": 20
     }
    ]
   },
@@ -5475,20 +5475,20 @@
    "set": "Xaku Prime Set",
    "slug": "xaku_prime_set",
    "category": "warframe",
-   "set_price_ingame": 25,
-   "set_price_online": 25,
+   "set_price_ingame": 28,
+   "set_price_online": 28,
    "parts_sum_ingame": 27,
    "parts_sum_online": 26,
    "missing_parts": 0,
-   "difference_ingame": 2,
-   "difference_online": 1,
-   "pct_ingame": 8.0,
-   "pct_online": 4.0,
+   "difference_ingame": -1,
+   "difference_online": -2,
+   "pct_ingame": -3.6,
+   "pct_online": -7.1,
    "parts": [
     {
      "slug": "xaku_prime_blueprint",
      "ingame": 15,
-     "online": 15
+     "online": 14
     },
     {
      "slug": "xaku_prime_chassis_blueprint",
@@ -5503,7 +5503,7 @@
     {
      "slug": "xaku_prime_systems_blueprint",
      "ingame": 5,
-     "online": 4
+     "online": 5
     }
    ]
   },
@@ -5511,15 +5511,15 @@
    "set": "Yareli Prime Set",
    "slug": "yareli_prime_set",
    "category": "warframe",
-   "set_price_ingame": 24,
-   "set_price_online": 22,
-   "parts_sum_ingame": 21,
-   "parts_sum_online": 21,
+   "set_price_ingame": 25,
+   "set_price_online": 25,
+   "parts_sum_ingame": 26,
+   "parts_sum_online": 25,
    "missing_parts": 0,
-   "difference_ingame": -3,
-   "difference_online": -1,
-   "pct_ingame": -12.5,
-   "pct_online": -4.5,
+   "difference_ingame": 1,
+   "difference_online": 0,
+   "pct_ingame": 4.0,
+   "pct_online": 0.0,
    "parts": [
     {
      "slug": "yareli_prime_blueprint",
@@ -5533,13 +5533,13 @@
     },
     {
      "slug": "yareli_prime_neuroptics_blueprint",
-     "ingame": 8,
-     "online": 8
+     "ingame": 7,
+     "online": 6
     },
     {
      "slug": "yareli_prime_systems_blueprint",
-     "ingame": 9,
-     "online": 9
+     "ingame": 15,
+     "online": 15
     }
    ]
   },
@@ -5547,15 +5547,15 @@
    "set": "Zakti Prime Set",
    "slug": "zakti_prime_set",
    "category": "weapon",
-   "set_price_ingame": 47,
-   "set_price_online": 47,
+   "set_price_ingame": 44,
+   "set_price_online": 44,
    "parts_sum_ingame": 30,
    "parts_sum_online": 30,
    "missing_parts": 0,
-   "difference_ingame": -17,
-   "difference_online": -17,
-   "pct_ingame": -36.2,
-   "pct_online": -36.2,
+   "difference_ingame": -14,
+   "difference_online": -14,
+   "pct_ingame": -31.8,
+   "pct_online": -31.8,
    "parts": [
     {
      "slug": "zakti_prime_barrel",
@@ -5580,32 +5580,32 @@
    "category": "warframe",
    "set_price_ingame": 70,
    "set_price_online": 70,
-   "parts_sum_ingame": 66,
-   "parts_sum_online": 61,
+   "parts_sum_ingame": 67,
+   "parts_sum_online": 64,
    "missing_parts": 0,
-   "difference_ingame": -4,
-   "difference_online": -9,
-   "pct_ingame": -5.7,
-   "pct_online": -12.9,
+   "difference_ingame": -3,
+   "difference_online": -6,
+   "pct_ingame": -4.3,
+   "pct_online": -8.6,
    "parts": [
     {
      "slug": "zephyr_prime_blueprint",
-     "ingame": 14,
-     "online": 14
+     "ingame": 19,
+     "online": 19
     },
     {
      "slug": "zephyr_prime_chassis_blueprint",
-     "ingame": 7,
-     "online": 7
+     "ingame": 6,
+     "online": 6
     },
     {
      "slug": "zephyr_prime_neuroptics_blueprint",
-     "ingame": 6,
-     "online": 5
+     "ingame": 7,
+     "online": 4
     },
     {
      "slug": "zephyr_prime_systems_blueprint",
-     "ingame": 39,
+     "ingame": 35,
      "online": 35
     }
    ]
@@ -5614,40 +5614,40 @@
    "set": "Zhuge Prime Set",
    "slug": "zhuge_prime_set",
    "category": "weapon",
-   "set_price_ingame": 49,
-   "set_price_online": 49,
-   "parts_sum_ingame": 38,
-   "parts_sum_online": 38,
+   "set_price_ingame": 45,
+   "set_price_online": 45,
+   "parts_sum_ingame": 52,
+   "parts_sum_online": 50,
    "missing_parts": 0,
-   "difference_ingame": -11,
-   "difference_online": -11,
-   "pct_ingame": -22.4,
-   "pct_online": -22.4,
+   "difference_ingame": 7,
+   "difference_online": 5,
+   "pct_ingame": 15.6,
+   "pct_online": 11.1,
    "parts": [
     {
      "slug": "zhuge_prime_barrel",
-     "ingame": 13,
-     "online": 13
+     "ingame": 14,
+     "online": 14
     },
     {
      "slug": "zhuge_prime_blueprint",
-     "ingame": 5,
-     "online": 5
-    },
-    {
-     "slug": "zhuge_prime_grip",
-     "ingame": 5,
-     "online": 5
-    },
-    {
-     "slug": "zhuge_prime_receiver",
      "ingame": 7,
      "online": 7
     },
     {
-     "slug": "zhuge_prime_string",
+     "slug": "zhuge_prime_grip",
+     "ingame": 6,
+     "online": 5
+    },
+    {
+     "slug": "zhuge_prime_receiver",
      "ingame": 8,
-     "online": 8
+     "online": 7
+    },
+    {
+     "slug": "zhuge_prime_string",
+     "ingame": 17,
+     "online": 17
     }
    ]
   },
@@ -5656,14 +5656,14 @@
    "slug": "zylok_prime_set",
    "category": "weapon",
    "set_price_ingame": 30,
-   "set_price_online": 24,
-   "parts_sum_ingame": 23,
-   "parts_sum_online": 23,
+   "set_price_online": 25,
+   "parts_sum_ingame": 29,
+   "parts_sum_online": 28,
    "missing_parts": 0,
-   "difference_ingame": -7,
-   "difference_online": -1,
-   "pct_ingame": -23.3,
-   "pct_online": -4.2,
+   "difference_ingame": -1,
+   "difference_online": 3,
+   "pct_ingame": -3.3,
+   "pct_online": 12.0,
    "parts": [
     {
      "slug": "zylok_prime_barrel",
@@ -5672,12 +5672,12 @@
     },
     {
      "slug": "zylok_prime_blueprint",
-     "ingame": 14,
-     "online": 14
+     "ingame": 19,
+     "online": 19
     },
     {
      "slug": "zylok_prime_receiver",
-     "ingame": 4,
+     "ingame": 5,
      "online": 4
     }
    ]
